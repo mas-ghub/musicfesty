@@ -1,0 +1,13 @@
+{
+  "name": "Festival Companion 2025",
+  "short_name": "Festival",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3498db",
+  "description": "Plan your festival, discover artists, play previews, and get live weather.",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

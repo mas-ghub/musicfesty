@@ -1,0 +1,313 @@
+{
+  "name": "End of the Road Festival 2025",
+  "days": ["Thursday", "Friday", "Saturday", "Sunday"],
+  "stages": {
+    "woods": { "name": "Woods", "icon": "fa-tree" },
+    "garden": { "name": "Garden", "icon": "fa-seedling" },
+    "bigtop": { "name": "Big Top", "icon": "fa-campground" },
+    "folly": { "name": "The Folly", "icon": "fa-archway" },
+    "boat": { "name": "Boat", "icon": "fa-anchor" },
+    "talking": { "name": "Talking Heads", "icon": "fa-microphone" },
+    "cinema": { "name": "Cinema", "icon": "fa-film" },
+    "roughtrade": { "name": "Rough Trade Signings", "icon": "fa-pen-nib" },
+    "ciderbus": { "name": "Cider Bus Tent", "icon": "fa-apple-alt" }
+  },
+  "schedule": {
+    "Thursday": {
+      "woods": [
+        { "time": "16:15 - 17:00", "artist": "Daraa Tribes" },
+        { "time": "17:45 - 18:30", "artist": "Westside Cowboy" },
+        { "time": "19:15 - 20:15", "artist": "Youth Lagoon" },
+        { "time": "21:15 - 22:45", "artist": "Sharon Van Etten & the Attachment Theory" }
+      ],
+      "folly": [
+        { "time": "15:45 - 16:30", "artist": "shortstraw." },
+        { "time": "17:15 - 18:00", "artist": "La Securite" },
+        { "time": "18:45 - 19:30", "artist": "Rogê" },
+        { "time": "20:15 - 21:00", "artist": "Anna Erhard" },
+        { "time": "21:45 - 22:45", "artist": "Getdown Services" },
+        { "time": "23:30 - 03:00", "artist": "Silent Disco" }
+      ],
+      "talking": [
+        { "time": "16:00 - 03:00", "artist": "Cinema, comedy and literature times are currently best guesses for all days - see programme for correct times" }
+      ],
+      "cinema": [
+        { "time": "16:00 - 18:00", "artist": "The Straight Story" },
+        { "time": "18:00 - 19:45", "artist": "Eraserhead" },
+        { "time": "19:45 - 22:30", "artist": "Mulholland Drive" },
+        { "time": "22:30 - 01:00", "artist": "Lost Highway" },
+        { "time": "01:00 - 03:00", "artist": "Wild At Heart" }
+      ],
+      "roughtrade": [
+        { "time": "16:00 - 16:30", "artist": "Sharon Van Etten & the Attachment Theory" }
+      ]
+    },
+    "Friday": {
+      "woods": [
+        { "time": "12:45 - 13:30", "artist": "Good Looks" },
+        { "time": "14:15 - 15:00", "artist": "Rosali" },
+        { "time": "15:45 - 16:45", "artist": "The Bug Club" },
+        { "time": "17:30 - 18:30", "artist": "Bombino" },
+        { "time": "19:15 - 20:30", "artist": "GOAT" },
+        { "time": "21:30 - 23:00", "artist": "Caribou" }
+      ],
+      "garden": [
+        { "time": "12:00 - 12:45", "artist": "Hayden Pedigo" },
+        { "time": "13:30 - 14:15", "artist": "Daisy Rickman" },
+        { "time": "15:00 - 15:45", "artist": "Florist" },
+        { "time": "16:30 - 17:30", "artist": "The Orchestra (For Now)" },
+        { "time": "18:15 - 19:15", "artist": "Broadside Hacks Presents: A Celebration of the Incredible String Band" },
+        { "time": "20:00 - 21:00", "artist": "Lisa O'Neill" },
+        { "time": "21:45 - 23:00", "artist": "Matt Berninger" },
+        { "time": "23:30 - 02:00", "artist": "Silent Disco (in the Singing Theatre)" }
+      ],
+      "bigtop": [
+        { "time": "12:00 - 12:45", "artist": "Makeshift Art Bar" },
+        { "time": "13:15 - 14:00", "artist": "Cubzoa" },
+        { "time": "14:30 - 15:15", "artist": "Man / Woman / Chainsaw" },
+        { "time": "15:45 - 16:30", "artist": "C.O.F.F.I.N" },
+        { "time": "17:15 - 18:00", "artist": "Dame Area" },
+        { "time": "18:45 - 19:45", "artist": "Mohammad Syfkhan" },
+        { "time": "20:30 - 21:30", "artist": "These New Puritans" },
+        { "time": "23:15 - 00:15", "artist": "Joy Orbison" },
+        { "time": "00:15 - 02:00", "artist": "Erol Alkan (DJ)" }
+      ],
+      "folly": [
+        { "time": "12:00 - 12:45", "artist": "Uwade" },
+        { "time": "13:15 - 14:00", "artist": "Ellie O'Neill" },
+        { "time": "14:30 - 15:15", "artist": "Dove Ellis" },
+        { "time": "15:45 - 16:30", "artist": "Silver Gore" },
+        { "time": "17:00 - 17:45", "artist": "C Turtle" },
+        { "time": "18:15 - 19:00", "artist": "Horse Jumper Of Love" },
+        { "time": "19:30 - 20:15", "artist": "Warhaus" },
+        { "time": "20:45 - 21:30", "artist": "Chastity Belt" },
+        { "time": "23:15 - 00:00", "artist": "SECRET SET" },
+        { "time": "00:30 - 01:15", "artist": "SECRET SET" },
+        { "time": "01:45 - 02:30", "artist": "SECRET SET" }
+      ],
+      "boat": [
+        { "time": "10:00 - 11:30", "artist": "Graham Smyth presents Music To Interact With" },
+        { "time": "12:30 - 13:15", "artist": "Rubie" },
+        { "time": "14:00 - 14:45", "artist": "Gal Go" },
+        { "time": "15:30 - 16:15", "artist": "Smote" },
+        { "time": "17:00 - 17:45", "artist": "Six Organs of Admittance" },
+        { "time": "18:30 - 19:15", "artist": "Jackie-O Motherfucker" },
+        { "time": "20:00 - 21:00", "artist": "Mandy, Indiana" },
+        { "time": "23:30 - 01:00", "artist": "Tom Ravenscroft (DJ)" }
+      ],
+      "talking": [
+        { "time": "10:00 - 10:45", "artist": "?" },
+        { "time": "10:45 - 11:30", "artist": "?" },
+        { "time": "11:30 - 12:15", "artist": "?" },
+        { "time": "12:45 - 13:00", "artist": "Chris Hall" },
+        { "time": "13:00 - 13:30", "artist": "Helen Bauer" },
+        { "time": "13:30 - 14:00", "artist": "Harriet Kemsley" },
+        { "time": "14:00 - 14:30", "artist": "Grace Campbell" },
+        { "time": "14:30 - 14:45", "artist": "Chris Hall" },
+        { "time": "16:00 - 16:45", "artist": "Uncut Q&A: Matt Berninger" },
+        { "time": "17:30 - 18:15", "artist": "Bridget Hayden and The Apparitions" },
+        { "time": "19:15 - 20:00", "artist": "Sabine McCalla" },
+        { "time": "21:00 - 21:45", "artist": "Ustad Noor Bakhsh" },
+        { "time": "23:30 - 00:15", "artist": "Michelle de Swarte" }
+      ],
+      "cinema": [
+        { "time": "10:00 - 11:30", "artist": "Flow" },
+        { "time": "11:30 - 13:30", "artist": "Robot Dreams" },
+        { "time": "13:30 - 15:30", "artist": "Deaf" },
+        { "time": "15:30 - 18:15", "artist": "Paris, Texas" },
+        { "time": "18:15 - 20:30", "artist": "Central Station" },
+        { "time": "20:30 - 22:15", "artist": "L'Atalante" },
+        { "time": "22:15 - 00:45", "artist": "Memories Of Murder" },
+        { "time": "00:45 - 02:45", "artist": "Funny Games" }
+      ],
+      "roughtrade": [
+        { "time": "17:30 - 18:00", "artist": "The Bug Club" }
+      ],
+      "ciderbus": [
+        { "time": "10:30 - 12:00", "artist": "Breakfast with the Ink Spots" },
+        { "time": "15:00 - 16:30", "artist": "Ringo Music Bingo" }
+      ]
+    },
+    "Saturday": {
+      "woods": [
+        { "time": "12:45 - 13:30", "artist": "The New Eves" },
+        { "time": "14:15 - 15:00", "artist": "The Golden Dregs" },
+        { "time": "15:45 - 16:45", "artist": "Jim Ghedi" },
+        { "time": "17:30 - 18:30", "artist": "Sofia Kourtesis" },
+        { "time": "19:15 - 20:30", "artist": "Mount Kimbie" },
+        { "time": "21:45 - 23:00", "artist": "Self Esteem" }
+      ],
+      "garden": [
+        { "time": "12:00 - 12:45", "artist": "Muireann Bradley" },
+        { "time": "13:30 - 14:15", "artist": "Jerron Paxton" },
+        { "time": "15:00 - 15:45", "artist": "Tyler Ballgame" },
+        { "time": "16:30 - 17:30", "artist": "Personal Trainer" },
+        { "time": "18:15 - 19:15", "artist": "Emma-Jean Thackray" },
+        { "time": "20:00 - 21:00", "artist": "Geordie Greep" },
+        { "time": "21:45 - 23:00", "artist": "Viagra Boys" },
+        { "time": "23:30 - 02:00", "artist": "Silent Disco (in the Singing Theatre)" }
+      ],
+      "bigtop": [
+        { "time": "12:00 - 12:45", "artist": "Search Results" },
+        { "time": "13:15 - 14:00", "artist": "TVOD" },
+        { "time": "14:30 - 15:15", "artist": "Mary In The Junkyard" },
+        { "time": "15:45 - 16:30", "artist": "Ex-Easter Island Head" },
+        { "time": "17:00 - 18:00", "artist": "Moonchild Sanelly" },
+        { "time": "18:45 - 19:45", "artist": "Moin" },
+        { "time": "20:30 - 21:30", "artist": "Throwing Muses" },
+        { "time": "23:15 - 00:15", "artist": "DIIV" },
+        { "time": "00:45 - 01:45", "artist": "Rizan Said" }
+      ],
+      "folly": [
+        { "time": "12:15 - 13:00", "artist": "The Sophs" },
+        { "time": "13:30 - 14:15", "artist": "Lily Seabird" },
+        { "time": "14:45 - 15:30", "artist": "Scott Lavene" },
+        { "time": "16:00 - 16:45", "artist": "Titanic" },
+        { "time": "17:15 - 18:00", "artist": "Greg Freeman" },
+        { "time": "18:30 - 19:15", "artist": "jasmine.4.t" },
+        { "time": "19:45 - 20:30", "artist": "Ducks Ltd." },
+        { "time": "21:00 - 21:45", "artist": "bdrmm" },
+        { "time": "23:00 - 23:45", "artist": "SECRET SET" },
+        { "time": "00:15 - 01:00", "artist": "SECRET SET" },
+        { "time": "01:30 - 02:15", "artist": "SECRET SET" }
+      ],
+      "boat": [
+        { "time": "12:30 - 13:15", "artist": "Dactyl Terra" },
+        { "time": "14:00 - 14:45", "artist": "RIP Magic" },
+        { "time": "15:30 - 16:15", "artist": "Black Fondu" },
+        { "time": "17:00 - 17:45", "artist": "Kassie Krut" },
+        { "time": "18:30 - 19:15", "artist": "TAAHLIAH" },
+        { "time": "20:00 - 21:00", "artist": "Takuya Nakamura" }
+      ],
+      "talking": [
+        { "time": "10:00 - 10:45", "artist": "?" },
+        { "time": "10:45 - 11:30", "artist": "?" },
+        { "time": "11:30 - 12:15", "artist": "?" },
+        { "time": "12:45 - 13:00", "artist": "Sharon Wanjohi" },
+        { "time": "13:00 - 13:30", "artist": "Lorna Rose Treen & Jonathan Oldfield" },
+        { "time": "13:30 - 14:30", "artist": "Adam Buxton Podcast" },
+        { "time": "14:30 - 15:00", "artist": "Sean McLaughlin" },
+        { "time": "15:00 - 15:15", "artist": "Sharon Wanjohi" },
+        { "time": "16:00 - 16:45", "artist": "Uncut Q&A: Kristin Hersh" },
+        { "time": "17:30 - 18:15", "artist": "Miriam Elhaji" },
+        { "time": "19:15 - 20:00", "artist": "Truman Sinclair" },
+        { "time": "21:00 - 21:45", "artist": "Jennifer Castle" },
+        { "time": "23:45 - 00:15", "artist": "Adam Riches: Dungeons 'n' Bastards" }
+      ],
+      "cinema": [
+        { "time": "10:00 - 11:45", "artist": "Danny, The Champion of The World" },
+        { "time": "11:45 - 13:30", "artist": "Koyaanisqatsi" },
+        { "time": "13:30 - 16:00", "artist": "The Boy Friend" },
+        { "time": "16:00 - 17:45", "artist": "The Bob's Burgers Movie" },
+        { "time": "17:45 - 19:30", "artist": "Funny Pages" },
+        { "time": "19:30 - 21:15", "artist": "Jandek on Corwood" },
+        { "time": "21:15 - 23:15", "artist": "The Sweet East" },
+        { "time": "23:15 - 01:30", "artist": "Pavements" },
+        { "time": "01:30 - 04:00", "artist": "Happiness" }
+      ],
+      "roughtrade": [
+        { "time": "15:00 - 15:30", "artist": "The New Eves" },
+        { "time": "17:00 - 17:30", "artist": "Viagra Boys" },
+        { "time": "17:45 - 18:00", "artist": "DIIV" },
+        { "time": "18:00 - 18:30", "artist": "Kristin Hersh" },
+        { "time": "18:30 - 19:00", "artist": "bdrmm" },
+        { "time": "19:00 - 19:30", "artist": "Moonchild Sanelly & Greg Freeman" },
+        { "time": "19:45 - 20:15", "artist": "jasmine.4.t" }
+      ],
+      "ciderbus": [
+        { "time": "10:30 - 12:00", "artist": "Breakfast with the Ink Spots" },
+        { "time": "15:00 - 16:30", "artist": "Ringo Music Bingo" }
+      ]
+    },
+    "Sunday": {
+      "woods": [
+        { "time": "12:45 - 13:30", "artist": "Floodlights" },
+        { "time": "14:15 - 15:00", "artist": "Ryan Davis & The Roadhouse Band" },
+        { "time": "15:45 - 16:30", "artist": "Sylvie Kreusch" },
+        { "time": "17:15 - 18:15", "artist": "Tropical Fuck Storm" },
+        { "time": "19:00 - 20:15", "artist": "Squid" },
+        { "time": "21:15 - 23:00", "artist": "Father John Misty" }
+      ],
+      "garden": [
+        { "time": "12:00 - 12:45", "artist": "Shovel Dance Collective" },
+        { "time": "13:30 - 14:15", "artist": "Jake Xerxes Fussell" },
+        { "time": "15:00 - 15:45", "artist": "Mark William Lewis" },
+        { "time": "16:30 - 17:30", "artist": "Vieux Farka Touré" },
+        { "time": "18:15 - 19:15", "artist": "Katy J Pearson" },
+        { "time": "20:00 - 21:00", "artist": "Sorry" },
+        { "time": "21:45 - 23:00", "artist": "Black Country, New Road" }
+      ],
+      "bigtop": [
+        { "time": "12:00 - 12:45", "artist": "Rob Auton & JF Abraham Present Words With Music" },
+        { "time": "13:15 - 14:00", "artist": "Cryogeyser" },
+        { "time": "14:30 - 15:15", "artist": "Bambara" },
+        { "time": "15:45 - 16:30", "artist": "Miso Extra" },
+        { "time": "17:00 - 18:00", "artist": "Mabe Fratti" },
+        { "time": "18:45 - 19:45", "artist": "Blawan" },
+        { "time": "20:30 - 21:30", "artist": "For Those I Love" },
+        { "time": "23:15 - 00:15", "artist": "John Maus" }
+      ],
+      "folly": [
+        { "time": "10:30 - 11:15", "artist": "Big Thief Double Infinity Album Playback" },
+        { "time": "12:15 - 13:00", "artist": "Long Fling" },
+        { "time": "13:30 - 14:15", "artist": "Theatre" },
+        { "time": "14:45 - 15:30", "artist": "Slow Fiction" },
+        { "time": "16:00 - 16:45", "artist": "Dutch Interior" },
+        { "time": "17:15 - 18:00", "artist": "Adult DVD" },
+        { "time": "18:30 - 19:15", "artist": "Anika" },
+        { "time": "19:45 - 20:30", "artist": "Trace Mountains" },
+        { "time": "21:00 - 21:45", "artist": "Sofie Royer" },
+        { "time": "23:00 - 23:45", "artist": "Fabiana Palladino" },
+        { "time": "00:15 - 01:00", "artist": "SECRET SET" },
+        { "time": "01:30 - 02:15", "artist": "SECRET SET" }
+      ],
+      "boat": [
+        { "time": "10:00 - 11:30", "artist": "How Does It Feel To Be Loved? Children's Disco" },
+        { "time": "12:30 - 13:15", "artist": "Eva May" },
+        { "time": "14:00 - 14:45", "artist": "Glasshouse Red Spider Mite" },
+        { "time": "15:30 - 16:15", "artist": "Gina Birch & the Unreasonables" },
+        { "time": "17:00 - 17:45", "artist": "Aili" },
+        { "time": "18:30 - 19:15", "artist": "Aunty Rayzor" },
+        { "time": "20:00 - 21:00", "artist": "Astrid Sonne" }
+      ],
+      "talking": [
+        { "time": "10:00 - 10:45", "artist": "?" },
+        { "time": "10:45 - 11:30", "artist": "?" },
+        { "time": "11:30 - 12:15", "artist": "?" },
+        { "time": "12:45 - 13:00", "artist": "Ivo Graham and Alex Kealy" },
+        { "time": "13:00 - 13:30", "artist": "Celya AB" },
+        { "time": "13:30 - 14:00", "artist": "Huge Davis" },
+        { "time": "14:00 - 14:30", "artist": "Stewart Lee" },
+        { "time": "14:30 - 14:45", "artist": "Ivo Graham and Alex Kealy" },
+        { "time": "16:00 - 16:45", "artist": "Uncut Q&A: Christopher Owens" },
+        { "time": "17:30 - 18:15", "artist": "Yoshika Colwell" },
+        { "time": "19:15 - 20:00", "artist": "Christopher Owens" },
+        { "time": "21:00 - 21:45", "artist": "Ned Collette" }
+      ],
+      "cinema": [
+        { "time": "10:00 - 12:00", "artist": "Coraline" },
+        { "time": "12:00 - 14:00", "artist": "A Girl Walks Home Alone At Night" },
+        { "time": "14:00 - 16:00", "artist": "Pearl" },
+        { "time": "16:00 - 16:30", "artist": "Andrea Arnold Q&A" },
+        { "time": "16:30 - 18:45", "artist": "Blue Velvet" },
+        { "time": "18:45 - 21:15", "artist": "Sinners" },
+        { "time": "21:15 - 23:30", "artist": "Train To Busan" },
+        { "time": "23:30 - 01:15", "artist": "Trash Humpers" },
+        { "time": "01:15 - 04:00", "artist": "The Wailing" }
+      ],
+      "roughtrade": [
+        { "time": "14:00 - 14:30", "artist": "Katy J Pearson" },
+        { "time": "14:30 - 15:00", "artist": "Christopher Owens" },
+        { "time": "15:00 - 15:30", "artist": "Anika" },
+        { "time": "15:45 - 16:15", "artist": "Bambara" },
+        { "time": "17:00 - 17:30", "artist": "Jake Xerxes Fussell" },
+        { "time": "17:30 - 18:00", "artist": "Miso Extra & Dutch Interior" },
+        { "time": "18:00 - 18:30", "artist": "Black Country, New Road & Sofie Royer" },
+        { "time": "19:00 - 19:30", "artist": "Tropical Fuck Storm" }
+      ],
+      "ciderbus": [
+        { "time": "10:30 - 12:00", "artist": "Breakfast with the Ink Spots / Ringo Music Bingo" }
+      ]
+    }
+  }
+}

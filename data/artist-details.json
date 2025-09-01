@@ -1,0 +1,5030 @@
+{
+  "Caribou": {
+    "bio": "Party-starter Dan Snaith has been making dancefloor-filling electronic music as Caribou for 20 years and sounds as fresh and effervescent as ever. Growing up in a small town in Canada, his first musical love was prog rock but he was always drawn to the potential of computers for making music. Caribou rose to fame with the beloved 2010 albumSwimand Snaith cemented his status with 2015’sOur Love(spawning the perfect, glistening Can’t Do Without You). His 2024 albumHoneybrims with euphoria, swapping the tender melancholy ofOur Lovefor feel-good beats and melodies that “twirl and dive like gamboling otters”.",
+    "image": "data/artists/images/Caribou.jpeg",
+    "tracks": [
+      {
+        "trackName": "Odessa",
+        "previewUrl": "data/artists/audio/Caribou - Odessa.mp3",
+        "source": "deezer",
+        "duration": 315
+      },
+      {
+        "trackName": "Never Come Back",
+        "previewUrl": "data/artists/audio/Caribou - Never Come Back.mp3",
+        "source": "deezer",
+        "duration": 305
+      },
+      {
+        "trackName": "Honey",
+        "previewUrl": "data/artists/audio/Caribou - Honey.mp3",
+        "source": "deezer",
+        "duration": 262
+      },
+      {
+        "trackName": "You and I",
+        "previewUrl": "data/artists/audio/Caribou - You and I.mp3",
+        "source": "deezer",
+        "duration": 243
+      },
+      {
+        "trackName": "Sun",
+        "previewUrl": "data/artists/audio/Caribou - Sun.mp3",
+        "source": "deezer",
+        "duration": 344
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Father John Misty": {
+    "bio": "Everyone’s favourite folk satirist and God’s very favourite customer Josh Tillman has a grandiose vibe on his latest album as Father John Misty.Mahashmashanais “a set of apocalyptic rockers where Jesus has gone AWOL and all the screws are coming loose”, which bodes well for his suave yet erratic live act where you never quite know what you’re going to get. Perfect for an era where a healthy dose of cynicism is necessary just to get you through the day, Father John Misty is a folk-singing philosopher for our times. EvenCher is a fan.",
+    "image": "data/artists/images/Father John Misty.jpg",
+    "tracks": [
+      {
+        "trackName": "Real Love Baby",
+        "previewUrl": "data/artists/audio/Father John Misty - Real Love Baby.mp3",
+        "source": "deezer",
+        "duration": 189
+      },
+      {
+        "trackName": "Mahashmashana",
+        "previewUrl": "data/artists/audio/Father John Misty - Mahashmashana.mp3",
+        "source": "deezer",
+        "duration": 559
+      },
+      {
+        "trackName": "I Guess Time Just Makes Fools of Us All",
+        "previewUrl": "data/artists/audio/Father John Misty - I Guess Time Just Makes Fools of Us All.mp3",
+        "source": "deezer",
+        "duration": 515
+      },
+      {
+        "trackName": "Josh Tillman and the Accidental Dose",
+        "previewUrl": "data/artists/audio/Father John Misty - Josh Tillman and the Accidental Dose.mp3",
+        "source": "deezer",
+        "duration": 312
+      },
+      {
+        "trackName": "Screamland",
+        "previewUrl": "data/artists/audio/Father John Misty - Screamland.mp3",
+        "source": "deezer",
+        "duration": 411
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Self Esteem": {
+    "bio": "Rebecca Lucy Taylor is one of the UK’s sharpest popstars. Previously one-half of indie duo Slow Club, she launched her solo career as Self Esteem in 2017 and immediately captured attention for her maximalist pop and scathing, fiercely feminist lyrics. Her 2021 albumPrioritise Pleasureis bursting with huge pop hooks and choir-backed choruses that netted her a Mercury Prize nomination and the Guardian’s Album Of the Year:“An out-and-proud pop star who dissects her emotions in pin-sharp, often darkly funny and always physically rousing testaments.”Self Esteem’s live performances are communal celebrations that will no doubt reach new heights after Taylor’s stint as Sally Bowles in Cabaret.",
+    "image": "data/artists/images/Self Esteem.jpg",
+    "tracks": [
+      {
+        "trackName": "Cheers To Me",
+        "previewUrl": "data/artists/audio/Self Esteem - Cheers To Me.mp3",
+        "source": "deezer",
+        "duration": 235
+      },
+      {
+        "trackName": "I Do And I Don't Care",
+        "previewUrl": "data/artists/audio/Self Esteem - I Do And I Don't Care.mp3",
+        "source": "deezer",
+        "duration": 288
+      },
+      {
+        "trackName": "The Deep Blue Okay",
+        "previewUrl": "data/artists/audio/Self Esteem - The Deep Blue Okay.mp3",
+        "source": "deezer",
+        "duration": 332
+      },
+      {
+        "trackName": "Focus Is Power",
+        "previewUrl": "data/artists/audio/Self Esteem - Focus Is Power.mp3",
+        "source": "deezer",
+        "duration": 186
+      },
+      {
+        "trackName": "The Curse",
+        "previewUrl": "data/artists/audio/Self Esteem - The Curse.mp3",
+        "source": "deezer",
+        "duration": 249
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sharon Van Etten & the Attachment Theory": {
+    "bio": "Forget everything you thought you knew about Sharon Van Etten: her decades of pained love songs and the adolescent crunch of her biggest hitSeventeenhave been the result of solo introspection but her work with The Attachment Theory in tow is totally new. Writing with a band for the first time since her breakout in the early 2010s, songs came about through jam sessions resulting in rich, velvety tones and sumptuous harmonies that feel like breaking through the fog into the brightness of day. The invigorating new process uncovered a sound that is “fresh and vibrant – more rock, more pop, and more immediate”.",
+    "image": "data/artists/images/Sharon Van Etten & the Attachment Theory.jpg",
+    "tracks": [
+      {
+        "trackName": "Seventeen",
+        "previewUrl": "data/artists/audio/Sharon Van Etten & the Attachment Theory - Seventeen.mp3",
+        "source": "deezer",
+        "duration": 266
+      },
+      {
+        "trackName": "Idiot Box",
+        "previewUrl": "data/artists/audio/Sharon Van Etten & the Attachment Theory - Idiot Box.mp3",
+        "source": "deezer",
+        "duration": 250
+      },
+      {
+        "trackName": "(What's So Funny 'Bout) Peace, Love and Understanding?",
+        "previewUrl": "data/artists/audio/Sharon Van Etten & the Attachment Theory - (What's So Funny 'Bout) Peace, Love and Understanding.mp3",
+        "source": "deezer",
+        "duration": 266
+      },
+      {
+        "trackName": "Every Time the Sun Comes Up",
+        "previewUrl": "data/artists/audio/Sharon Van Etten & the Attachment Theory - Every Time the Sun Comes Up.mp3",
+        "source": "deezer",
+        "duration": 263
+      },
+      {
+        "trackName": "Afterlife",
+        "previewUrl": "data/artists/audio/Sharon Van Etten & the Attachment Theory - Afterlife.mp3",
+        "source": "deezer",
+        "duration": 248
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Black Country, New Road": {
+    "bio": "Firm EOTR favourites Black Country, New Road last joined us in 2021. The Cambridge six-piece make experimental post-punk music that has netted them critical acclaim and a Mercury Prize nomination. Their wordy approach to rock is underpinned by saxophone blasts, a violin that trips around wild piano runs and is never anything less than intoxicating.",
+    "image": "data/artists/images/Black Country, New Road.jpg",
+    "tracks": [
+      {
+        "trackName": "Concorde",
+        "previewUrl": "data/artists/audio/Black Country, New Road - Concorde.mp3",
+        "source": "deezer",
+        "duration": 363
+      },
+      {
+        "trackName": "The Place Where He Inserted the Blade",
+        "previewUrl": "data/artists/audio/Black Country, New Road - The Place Where He Inserted the Blade.mp3",
+        "source": "deezer",
+        "duration": 433
+      },
+      {
+        "trackName": "Nancy Tries to Take the Night",
+        "previewUrl": "data/artists/audio/Black Country, New Road - Nancy Tries to Take the Night.mp3",
+        "source": "deezer",
+        "duration": 396
+      },
+      {
+        "trackName": "Good Will Hunting",
+        "previewUrl": "data/artists/audio/Black Country, New Road - Good Will Hunting.mp3",
+        "source": "deezer",
+        "duration": 297
+      },
+      {
+        "trackName": "Sunglasses",
+        "previewUrl": "data/artists/audio/Black Country, New Road - Sunglasses.mp3",
+        "source": "deezer",
+        "duration": 533
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "DIIV": {
+    "bio": "Early 2010s Brooklyn legends DIIV not only revived shoegaze but also made it out of the blogosphere with their dreamy guitar washes and intimate, whisper-in-your-ear vocals from Zachary Cole Smith. The band’s 2024 albumFrog In Boiling Wateris “their most effortlessly beautiful record yet” that gazes into oblivion and asks, hey is that a glimmer of hope?",
+    "image": "data/artists/images/DIIV.jpg",
+    "tracks": [
+      {
+        "trackName": "Doused",
+        "previewUrl": "data/artists/audio/DIIV - Doused.mp3",
+        "source": "deezer",
+        "duration": 223
+      },
+      {
+        "trackName": "Under the Sun",
+        "previewUrl": "data/artists/audio/DIIV - Under the Sun.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Blankenship",
+        "previewUrl": "data/artists/audio/DIIV - Blankenship.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "Raining On Your Pillow",
+        "previewUrl": "data/artists/audio/DIIV - Raining On Your Pillow.mp3",
+        "source": "deezer",
+        "duration": 233
+      },
+      {
+        "trackName": "Return of Youth",
+        "previewUrl": "data/artists/audio/DIIV - Return of Youth.mp3",
+        "source": "deezer",
+        "duration": 458
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Geordie Greep": {
+    "bio": "Like a deranged crooner, the ex-black midi frontman has a bit of the pantomime villain about him – particularly on his debut solo album,The New Sound. Let loose from his bandmates, he plays the parts of many hopeless men with a penchant for Brazilian tropicalia and wailing guitar solos amid the Big Band numbers. An exhilarating ride.",
+    "image": "data/artists/images/Geordie Greep.jpg",
+    "tracks": [
+      {
+        "trackName": "Holy, Holy",
+        "previewUrl": "data/artists/audio/Geordie Greep - Holy, Holy.mp3",
+        "source": "deezer",
+        "duration": 363
+      },
+      {
+        "trackName": "Motorbike",
+        "previewUrl": "data/artists/audio/Geordie Greep - Motorbike.mp3",
+        "source": "deezer",
+        "duration": 361
+      },
+      {
+        "trackName": "Blues",
+        "previewUrl": "data/artists/audio/Geordie Greep - Blues.mp3",
+        "source": "deezer",
+        "duration": 342
+      },
+      {
+        "trackName": "As if Waltz",
+        "previewUrl": "data/artists/audio/Geordie Greep - As if Waltz.mp3",
+        "source": "deezer",
+        "duration": 473
+      },
+      {
+        "trackName": "Through a War",
+        "previewUrl": "data/artists/audio/Geordie Greep - Through a War.mp3",
+        "source": "deezer",
+        "duration": 344
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "GOAT": {
+    "bio": "You never quite know what to expect from Swedish noise-masters GOAT. Decked out in masks and costumes, they are a melting pot of influences: afrobeat, psychedelia, jazz, you name it, they got it. Their true origins are a mystery (there’s an outlandish backstory that we don’t believe a word of), as unpredictable and invigorating as they are on stage.",
+    "image": "data/artists/images/GOAT.jpg",
+    "tracks": [
+      {
+        "trackName": "Goatbrain",
+        "previewUrl": "data/artists/audio/GOAT - Goatbrain.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "Let it Burn",
+        "previewUrl": "data/artists/audio/GOAT - Let it Burn.mp3",
+        "source": "deezer",
+        "duration": 363
+      },
+      {
+        "trackName": "Run To Your Mama",
+        "previewUrl": "data/artists/audio/GOAT - Run To Your Mama.mp3",
+        "source": "deezer",
+        "duration": 142
+      },
+      {
+        "trackName": "Under No Nation",
+        "previewUrl": "data/artists/audio/GOAT - Under No Nation.mp3",
+        "source": "deezer",
+        "duration": 257
+      },
+      {
+        "trackName": "Ship Of Fools",
+        "previewUrl": "data/artists/audio/GOAT - Ship Of Fools.mp3",
+        "source": "deezer",
+        "duration": 334
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Matt Berninger": {
+    "bio": "The National’s frontman makes his debut at EOTR this year, building on his 2020 solo debutSerpentine Prisonwhich became, for many, the sound of a strange, locked-down year. Intimate and generous, with his instantly recognisable voice that goes so low it dissolves into a whisper, his solo work “kneels at the altar of classic songwriting” – elegant, emotional and swooning.",
+    "image": "data/artists/images/Matt Berninger.jpeg",
+    "tracks": [
+      {
+        "trackName": "Bonnet Of Pins",
+        "previewUrl": "data/artists/audio/Matt Berninger - Bonnet Of Pins.mp3",
+        "source": "deezer",
+        "duration": 287
+      },
+      {
+        "trackName": "No Love",
+        "previewUrl": "data/artists/audio/Matt Berninger - No Love.mp3",
+        "source": "deezer",
+        "duration": 235
+      },
+      {
+        "trackName": "Times Of Difficulty",
+        "previewUrl": "data/artists/audio/Matt Berninger - Times Of Difficulty.mp3",
+        "source": "deezer",
+        "duration": 319
+      },
+      {
+        "trackName": "Little By Little",
+        "previewUrl": "data/artists/audio/Matt Berninger - Little By Little.mp3",
+        "source": "deezer",
+        "duration": 301
+      },
+      {
+        "trackName": "Silver Jeep",
+        "previewUrl": "data/artists/audio/Matt Berninger - Silver Jeep.mp3",
+        "source": "deezer",
+        "duration": 233
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mount Kimbie": {
+    "bio": "Mount Kimbie’s brand of experimental electronic music is laden with texture and genre-defying innovation. From their days as a floor-shaking dubstep-influenced duo to their recent reinvention as live four-piece, they’ve explored everything from lo-fi pop to techno to post-punk: their 2024 albumThe Sunset Violentis a shoe-gazy guitar-driven record that “sparkle[s] with a morose charm”.",
+    "image": "data/artists/images/Mount Kimbie.jpg",
+    "tracks": [
+      {
+        "trackName": "feel away",
+        "previewUrl": "data/artists/audio/Mount Kimbie - feel away.mp3",
+        "source": "deezer",
+        "duration": 203
+      },
+      {
+        "trackName": "Marilyn",
+        "previewUrl": "data/artists/audio/Mount Kimbie - Marilyn.mp3",
+        "source": "deezer",
+        "duration": 251
+      },
+      {
+        "trackName": "Made To Stray",
+        "previewUrl": "data/artists/audio/Mount Kimbie - Made To Stray.mp3",
+        "source": "deezer",
+        "duration": 286
+      },
+      {
+        "trackName": "Empty And Silent (feat. King Krule)",
+        "previewUrl": "data/artists/audio/Mount Kimbie - Empty And Silent (feat. King Krule).mp3",
+        "source": "deezer",
+        "duration": 367
+      },
+      {
+        "trackName": "Shipwreck",
+        "previewUrl": "data/artists/audio/Mount Kimbie - Shipwreck.mp3",
+        "source": "deezer",
+        "duration": 245
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Viagra Boys": {
+    "bio": "There may be no punks funnier than the Viagra Boys – see “Sports”, on which they critique hypermasculinity and also just name a load of different kinds of balls – but their satire is used only for good. Absurd, hilarious noise with a grit and scuzz that radiates energy and lights a fire in your belly.",
+    "image": "data/artists/images/Viagra Boys.jpg",
+    "tracks": [
+      {
+        "trackName": "Man Made of Meat",
+        "previewUrl": "data/artists/audio/Viagra Boys - Man Made of Meat.mp3",
+        "source": "deezer",
+        "duration": 189
+      },
+      {
+        "trackName": "Punk Rock Loser",
+        "previewUrl": "data/artists/audio/Viagra Boys - Punk Rock Loser.mp3",
+        "source": "deezer",
+        "duration": 237
+      },
+      {
+        "trackName": "Waterboy",
+        "previewUrl": "data/artists/audio/Viagra Boys - Waterboy.mp3",
+        "source": "deezer",
+        "duration": 178
+      },
+      {
+        "trackName": "Sports",
+        "previewUrl": "data/artists/audio/Viagra Boys - Sports.mp3",
+        "source": "deezer",
+        "duration": 237
+      },
+      {
+        "trackName": "I Feel Alive",
+        "previewUrl": "data/artists/audio/Viagra Boys - I Feel Alive.mp3",
+        "source": "deezer",
+        "duration": 269
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Christopher Owens": {
+    "bio": "Christopher Owens has been through it – cults, addiction, a motorbike crash, homelessness and the death of his Girls bandmate – but his 2024 albumI Wanna Run Barefoot Through Your Hairbuzzes with hope. His fragile vocals and fuzzy, warm guitar tone are as beautiful as they are raw, the sound of a renewed love for – and redemption in – music.",
+    "image": "data/artists/images/Christopher Owens.jpg",
+    "tracks": [
+      {
+        "trackName": "No Good",
+        "previewUrl": "data/artists/audio/Christopher Owens - No Good.mp3",
+        "source": "deezer",
+        "duration": 213
+      },
+      {
+        "trackName": "Beautiful Horses",
+        "previewUrl": "data/artists/audio/Christopher Owens - Beautiful Horses.mp3",
+        "source": "deezer",
+        "duration": 303
+      },
+      {
+        "trackName": "I Think About Heaven",
+        "previewUrl": "data/artists/audio/Christopher Owens - I Think About Heaven.mp3",
+        "source": "deezer",
+        "duration": 364
+      },
+      {
+        "trackName": "White Flag",
+        "previewUrl": "data/artists/audio/Christopher Owens - White Flag.mp3",
+        "source": "deezer",
+        "duration": 302
+      },
+      {
+        "trackName": "Do You Need A Friend",
+        "previewUrl": "data/artists/audio/Christopher Owens - Do You Need A Friend.mp3",
+        "source": "deezer",
+        "duration": 435
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Emma-Jean Thackray": {
+    "bio": "You name it, Emma-Jean Thackray can do it: play the cornet, sing, lead a band, DJ, run a label, arrange an intergalactically complex jazz EP? All in a day’s work for the Leeds-born musician. Her distinct take on nu-jazz is spiritually-minded and designed to get both your mind and body moving. “The groove is the most important thing,” she says, and it’s been ever-present in her work since day one.",
+    "image": "data/artists/images/Emma-Jean Thackray.jpeg",
+    "tracks": [
+      {
+        "trackName": "Black Hole (feat. Reggie Watts)",
+        "previewUrl": "data/artists/audio/Emma-Jean Thackray - Black Hole (feat. Reggie Watts).mp3",
+        "source": "deezer",
+        "duration": 252
+      },
+      {
+        "trackName": "It’s Okay (feat. Kassa Overall)",
+        "previewUrl": "data/artists/audio/Emma-Jean Thackray - It’s Okay (feat. Kassa Overall).mp3",
+        "source": "deezer",
+        "duration": 211
+      },
+      {
+        "trackName": "Say Something",
+        "previewUrl": "data/artists/audio/Emma-Jean Thackray - Say Something.mp3",
+        "source": "deezer",
+        "duration": 229
+      },
+      {
+        "trackName": "Weirdo",
+        "previewUrl": "data/artists/audio/Emma-Jean Thackray - Weirdo.mp3",
+        "source": "deezer",
+        "duration": 279
+      },
+      {
+        "trackName": "Movementt",
+        "previewUrl": "data/artists/audio/Emma-Jean Thackray - Movementt.mp3",
+        "source": "deezer",
+        "duration": 213
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Erol Alkan (DJ)": {
+    "bio": "With a long history as one of the country’s finest tastemakers – first running iconic London indie night TRASH and later as a dance DJ and producer – Erol Alkan’s sets are full of moments that make you feel almost unbearably alive. Expect the unexpected: disco,blog, techno, Kylie… anything could be lurking in his record bag.",
+    "image": "data/artists/images/Erol Alkan (DJ).jpg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "John Maus": {
+    "bio": "Deep-voiced John Maus never fails to deliver an intensely emotional live show. His gothic pop is coloured by Medieval church modes and heavy reverb to create a reverent air, vocals emerging from the mist of antique synths and horror-film discords. Doom is never far away in Maus’s music, leaving you clinging to the hope that glimmers through.",
+    "image": "data/artists/images/John Maus.jpg",
+    "tracks": [
+      {
+        "trackName": "Hey Moon",
+        "previewUrl": "data/artists/audio/John Maus - Hey Moon.mp3",
+        "source": "deezer",
+        "duration": 248
+      },
+      {
+        "trackName": "Bennington (2007)",
+        "previewUrl": "data/artists/audio/John Maus - Bennington (2007).mp3",
+        "source": "deezer",
+        "duration": 193
+      },
+      {
+        "trackName": "Came & Got",
+        "previewUrl": "data/artists/audio/John Maus - Came & Got.mp3",
+        "source": "deezer",
+        "duration": 152
+      },
+      {
+        "trackName": "Cop Killer",
+        "previewUrl": "data/artists/audio/John Maus - Cop Killer.mp3",
+        "source": "deezer",
+        "duration": 162
+      },
+      {
+        "trackName": "The Peace That Earth Cannot Give",
+        "previewUrl": "data/artists/audio/John Maus - The Peace That Earth Cannot Give.mp3",
+        "source": "deezer",
+        "duration": 169
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Katy J Pearson": {
+    "bio": "Bristol-based Katy J Pearson’s unique voice has long been a favourite of the British indie scene. Her 2024 albumSomeday, Nowsaw Katy working with producer Bullion to bring more synthetic sounds into her music: chopped-up vocals and electronic flourishes add a new palette to her intimate songwriting, a little extra pep in its step.",
+    "image": "data/artists/images/Katy J Pearson.jpg",
+    "tracks": [
+      {
+        "trackName": "Return",
+        "previewUrl": "data/artists/audio/Katy J Pearson - Return.mp3",
+        "source": "deezer",
+        "duration": 243
+      },
+      {
+        "trackName": "Beautiful Soul",
+        "previewUrl": "data/artists/audio/Katy J Pearson - Beautiful Soul.mp3",
+        "source": "deezer",
+        "duration": 196
+      },
+      {
+        "trackName": "Take Back The Radio",
+        "previewUrl": "data/artists/audio/Katy J Pearson - Take Back The Radio.mp3",
+        "source": "deezer",
+        "duration": 301
+      },
+      {
+        "trackName": "Talk Over Town",
+        "previewUrl": "data/artists/audio/Katy J Pearson - Talk Over Town.mp3",
+        "source": "deezer",
+        "duration": 352
+      },
+      {
+        "trackName": "Tonight",
+        "previewUrl": "data/artists/audio/Katy J Pearson - Tonight.mp3",
+        "source": "deezer",
+        "duration": 237
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Lisa O’Neill": {
+    "bio": "Lisa O’Neill’s mesmerising voice is one of the most evocative in modern folk music. You might recognise her magnificent, deeply emotional cover of Bob Dylan’s “All The Tired Horses” from the final episode of Peaky Blinders but the Irish musician’s 2023 album,All Of This Is Chance,was inspired by the natural world and the deep, old sounds that lie within it, perfectly captured by O’Neill’s stark, redolent voice.",
+    "image": "data/artists/images/Lisa O’Neill.jpeg",
+    "tracks": [
+      {
+        "trackName": "Blackbird",
+        "previewUrl": "data/artists/audio/Lisa O’Neill - Blackbird.mp3",
+        "source": "deezer",
+        "duration": 194
+      },
+      {
+        "trackName": "Old Note",
+        "previewUrl": "data/artists/audio/Lisa O’Neill - Old Note.mp3",
+        "source": "deezer",
+        "duration": 367
+      },
+      {
+        "trackName": "Pothole in the Sky",
+        "previewUrl": "data/artists/audio/Lisa O’Neill - Pothole in the Sky.mp3",
+        "source": "deezer",
+        "duration": 234
+      },
+      {
+        "trackName": "All the Tired Horses",
+        "previewUrl": "data/artists/audio/Lisa O’Neill - All the Tired Horses.mp3",
+        "source": "deezer",
+        "duration": 192
+      },
+      {
+        "trackName": "Rock the Machine",
+        "previewUrl": "data/artists/audio/Lisa O’Neill - Rock the Machine.mp3",
+        "source": "deezer",
+        "duration": 316
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mabe Fratti": {
+    "bio": "Mabe Fratti makes music that doesn’t really sound like anything else that exists. A classically trained cellist, you can hear echoes of formal classical music in her avant-garde compositions, but they’re twisted into angular new shapes, settling on the boundaries of jazz, hinting at the outer edges of pop, even occasionally feinting in the direction of post-rock… but ultimately something completely on its own.",
+    "image": "data/artists/images/Mabe Fratti.jpg",
+    "tracks": [
+      {
+        "trackName": "Kravitz",
+        "previewUrl": "data/artists/audio/Mabe Fratti - Kravitz.mp3",
+        "source": "deezer",
+        "duration": 273
+      },
+      {
+        "trackName": "Escarbo dimensiones",
+        "previewUrl": "data/artists/audio/Mabe Fratti - Escarbo dimensiones.mp3",
+        "source": "deezer",
+        "duration": 208
+      },
+      {
+        "trackName": "Oídos",
+        "previewUrl": "data/artists/audio/Mabe Fratti - Oídos.mp3",
+        "source": "deezer",
+        "duration": 206
+      },
+      {
+        "trackName": "Quieras o no",
+        "previewUrl": "data/artists/audio/Mabe Fratti - Quieras o no.mp3",
+        "source": "deezer",
+        "duration": 172
+      },
+      {
+        "trackName": "La dueña",
+        "previewUrl": "data/artists/audio/Mabe Fratti - La dueña.mp3",
+        "source": "deezer",
+        "duration": 221
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Moin": {
+    "bio": "Moin may have begun as a spin-off of Raime (industrial techno meets 80s goth) but the London trio has become a mainstay of dirgy guitar experimentalism, recruiting a rotating cast of vocalists and maintaining a healthy interest in the avant-garde. Some songs sound like pop hits run over with a steam roller, others just like pure chaos.",
+    "image": "data/artists/images/Moin.avif",
+    "tracks": [
+      {
+        "trackName": "Lift You",
+        "previewUrl": "data/artists/audio/Moin - Lift You.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "C'mon Dive",
+        "previewUrl": "data/artists/audio/Moin - C'mon Dive.mp3",
+        "source": "deezer",
+        "duration": 220
+      },
+      {
+        "trackName": "Guess It's Wrecked",
+        "previewUrl": "data/artists/audio/Moin - Guess It's Wrecked.mp3",
+        "source": "deezer",
+        "duration": 130
+      },
+      {
+        "trackName": "Happy In The Wrong Way",
+        "previewUrl": "data/artists/audio/Moin - Happy In The Wrong Way.mp3",
+        "source": "deezer",
+        "duration": 265
+      },
+      {
+        "trackName": "We Know What Gives",
+        "previewUrl": "data/artists/audio/Moin - We Know What Gives.mp3",
+        "source": "deezer",
+        "duration": 204
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Personal Trainer": {
+    "bio": "Are they a band? Are they a collective? Does it matter? Personal Trainer is the delightful Dutch project with an ever-evolving headcount, revolving around the constant presence of Willem Smit. Their vibe is clown-having-an-existential-crisis – bouncy, fun party tunes with an underlying anxiety.",
+    "image": "data/artists/images/Personal Trainer.jpg",
+    "tracks": [
+      {
+        "trackName": "The Lazer",
+        "previewUrl": "data/artists/audio/Personal Trainer - The Lazer.mp3",
+        "source": "deezer",
+        "duration": 231
+      },
+      {
+        "trackName": "Intangible",
+        "previewUrl": "data/artists/audio/Personal Trainer - Intangible.mp3",
+        "source": "deezer",
+        "duration": 178
+      },
+      {
+        "trackName": "I Can Be Your Personal Trainer",
+        "previewUrl": "data/artists/audio/Personal Trainer - I Can Be Your Personal Trainer.mp3",
+        "source": "deezer",
+        "duration": 177
+      },
+      {
+        "trackName": "Cyan",
+        "previewUrl": "data/artists/audio/Personal Trainer - Cyan.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Rug Busters (Riptide Remix)",
+        "previewUrl": "data/artists/audio/Personal Trainer - Rug Busters (Riptide Remix).mp3",
+        "source": "deezer",
+        "duration": 338
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sofia Kourtesis": {
+    "bio": "Peruvian DJ and producer Sofia Kourtesis blends house music with ambient textures to create tracks that are both hugely danceable and full of feels. “A masterclass in emotive electronic production,” her debut albumMadres(2023) is brimming with infectious hooks and ajoie de vivrethat means any tears on the dancefloor are the happiest kind.",
+    "image": "data/artists/images/Sofia Kourtesis.jpeg",
+    "tracks": [
+      {
+        "trackName": "Merchants (Sofia Kourtesis Remix)",
+        "previewUrl": "data/artists/audio/Sofia Kourtesis - Merchants (Sofia Kourtesis Remix).mp3",
+        "source": "deezer",
+        "duration": 280
+      },
+      {
+        "trackName": "Unidos",
+        "previewUrl": "data/artists/audio/Sofia Kourtesis - Unidos.mp3",
+        "source": "deezer",
+        "duration": 317
+      },
+      {
+        "trackName": "Si Te Portas Bonito",
+        "previewUrl": "data/artists/audio/Sofia Kourtesis - Si Te Portas Bonito.mp3",
+        "source": "deezer",
+        "duration": 301
+      },
+      {
+        "trackName": "Corazón",
+        "previewUrl": "data/artists/audio/Sofia Kourtesis - Corazón.mp3",
+        "source": "deezer",
+        "duration": 252
+      },
+      {
+        "trackName": "Nitzan and Aminaa",
+        "previewUrl": "data/artists/audio/Sofia Kourtesis - Nitzan and Aminaa.mp3",
+        "source": "deezer",
+        "duration": 355
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sorry": {
+    "bio": "Don’t bother trying to define Sorry: the London band will only release another song that deliberately destroys your argument. Taking in everything from trip-hop to grunge, jazz to trap, shoegaze to pure pop, they came up through the Windmill scene in south London and are only really interested in doing their own thing.",
+    "image": "data/artists/images/Sorry.jpg",
+    "tracks": [
+      {
+        "trackName": "Echoes",
+        "previewUrl": "data/artists/audio/Sorry - Echoes.mp3",
+        "source": "deezer",
+        "duration": 221
+      },
+      {
+        "trackName": "Snakes",
+        "previewUrl": "data/artists/audio/Sorry - Snakes.mp3",
+        "source": "deezer",
+        "duration": 221
+      },
+      {
+        "trackName": "Waxwing",
+        "previewUrl": "data/artists/audio/Sorry - Waxwing.mp3",
+        "source": "deezer",
+        "duration": 215
+      },
+      {
+        "trackName": "Starstruck",
+        "previewUrl": "data/artists/audio/Sorry - Starstruck.mp3",
+        "source": "deezer",
+        "duration": 208
+      },
+      {
+        "trackName": "Starstruck (Single Version)",
+        "previewUrl": "data/artists/audio/Sorry - Starstruck (Single Version).mp3",
+        "source": "deezer",
+        "duration": 204
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "The Bug Club": {
+    "bio": "If you like your indie rock with a healthy side-order of silliness then The Bug Club are for you. The Welsh duo recently signed to Subpop and have all the energy of a couple of weirdos amusing each other and not taking anything too seriously. “Their melodies whirr with the sort of tossed-off brilliance you can’t fake,” good time tunes for short attention spans.",
+    "image": "data/artists/images/The Bug Club.jpg",
+    "tracks": [
+      {
+        "trackName": "A Bit Like James Bond",
+        "previewUrl": "data/artists/audio/The Bug Club - A Bit Like James Bond.mp3",
+        "source": "deezer",
+        "duration": 158
+      },
+      {
+        "trackName": "Lonsdale Slipons",
+        "previewUrl": "data/artists/audio/The Bug Club - Lonsdale Slipons.mp3",
+        "source": "deezer",
+        "duration": 133
+      },
+      {
+        "trackName": "Appropriate Emotions",
+        "previewUrl": "data/artists/audio/The Bug Club - Appropriate Emotions.mp3",
+        "source": "deezer",
+        "duration": 206
+      },
+      {
+        "trackName": "Jealous Boy",
+        "previewUrl": "data/artists/audio/The Bug Club - Jealous Boy.mp3",
+        "source": "deezer",
+        "duration": 159
+      },
+      {
+        "trackName": "Beep Boop Computers",
+        "previewUrl": "data/artists/audio/The Bug Club - Beep Boop Computers.mp3",
+        "source": "deezer",
+        "duration": 158
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "These New Puritans": {
+    "bio": "Treading the line between brutal and beautiful, Essex twins Jack and George Barnett’s These New Puritans have morphed from furious punks to hungrily creative weavers of worlds. Together they spin everything from hawk calls to Portuguese fado into intricate, orchestral songs that are impossible to categorise but thrilling to experience.",
+    "image": "data/artists/images/These New Puritans.jpeg",
+    "tracks": [
+      {
+        "trackName": "A Season In Hell",
+        "previewUrl": "data/artists/audio/These New Puritans - A Season In Hell.mp3",
+        "source": "deezer",
+        "duration": 303
+      },
+      {
+        "trackName": "Fragment Two",
+        "previewUrl": "data/artists/audio/These New Puritans - Fragment Two.mp3",
+        "source": "deezer",
+        "duration": 270
+      },
+      {
+        "trackName": "We Want War",
+        "previewUrl": "data/artists/audio/These New Puritans - We Want War.mp3",
+        "source": "deezer",
+        "duration": 443
+      },
+      {
+        "trackName": "Waiting",
+        "previewUrl": "data/artists/audio/These New Puritans - Waiting.mp3",
+        "source": "deezer",
+        "duration": 188
+      },
+      {
+        "trackName": "V (Island Song)",
+        "previewUrl": "data/artists/audio/These New Puritans - V (Island Song).mp3",
+        "source": "deezer",
+        "duration": 556
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Throwing Muses": {
+    "bio": "The iconic Kristin Hersh formed Throwing Muses while at high school but they became known as one of the greatest 90s college bands – all spiky, angular song structures and clever, surreal lyrics. Hersh’s guttural roars punctuate them, drawing on something deep within. Dirty, biting music about the grime of being alive.",
+    "image": "data/artists/images/Throwing Muses.jpg",
+    "tracks": [
+      {
+        "trackName": "Two Step",
+        "previewUrl": "data/artists/audio/Throwing Muses - Two Step.mp3",
+        "source": "deezer",
+        "duration": 274
+      },
+      {
+        "trackName": "Drugstore Drastic",
+        "previewUrl": "data/artists/audio/Throwing Muses - Drugstore Drastic.mp3",
+        "source": "deezer",
+        "duration": 207
+      },
+      {
+        "trackName": "Not Too Soon",
+        "previewUrl": "data/artists/audio/Throwing Muses - Not Too Soon.mp3",
+        "source": "deezer",
+        "duration": 197
+      },
+      {
+        "trackName": "Moonlight Concessions",
+        "previewUrl": "data/artists/audio/Throwing Muses - Moonlight Concessions.mp3",
+        "source": "deezer",
+        "duration": 156
+      },
+      {
+        "trackName": "Theremini",
+        "previewUrl": "data/artists/audio/Throwing Muses - Theremini.mp3",
+        "source": "deezer",
+        "duration": 193
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Tropical Fuck Storm": {
+    "bio": "If you’re in the market for music to sandpaper your soul, Tropical Fuck Storm have you covered. The Australian band, comprised of former members of The Drones, High Tension and Mod Con, make catchy, abrasive psychedelia, flecked with anxiety-inducing existentialism and otherworldly synths. In the band’s own words: “weird music for people who are sick of the same old shit”.",
+    "image": "data/artists/images/Tropical Fuck Storm.jpg",
+    "tracks": [
+      {
+        "trackName": "You Let My Tyres Down",
+        "previewUrl": "data/artists/audio/Tropical Fuck Storm - You Let My Tyres Down.mp3",
+        "source": "deezer",
+        "duration": 341
+      },
+      {
+        "trackName": "Goon Show",
+        "previewUrl": "data/artists/audio/Tropical Fuck Storm - Goon Show.mp3",
+        "source": "deezer",
+        "duration": 306
+      },
+      {
+        "trackName": "Irukandji Syndrome",
+        "previewUrl": "data/artists/audio/Tropical Fuck Storm - Irukandji Syndrome.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Teeth Marché",
+        "previewUrl": "data/artists/audio/Tropical Fuck Storm - Teeth Marché.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "Stepping On A Rake",
+        "previewUrl": "data/artists/audio/Tropical Fuck Storm - Stepping On A Rake.mp3",
+        "source": "deezer",
+        "duration": 227
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Vieux Farka Touré": {
+    "bio": "Known by some as the Hendrix of the Sahara, Vieux Farka Touré is more thanjusta virtuoso guitarist: he’s also a melder of sounds and a songwriter with an instinct for celebratory vibes. He fuses bluesy sounds with a Latin slant, pulls from his own West African roots, collaborates with psych-rock faves Khruangbin and homages his dad, the Malian artist Ali Farka Touré.",
+    "image": "data/artists/images/Vieux Farka Touré.jpg",
+    "tracks": [
+      {
+        "trackName": "Tongo Barra",
+        "previewUrl": "data/artists/audio/Vieux Farka Touré - Tongo Barra.mp3",
+        "source": "deezer",
+        "duration": 333
+      },
+      {
+        "trackName": "Savanne",
+        "previewUrl": "data/artists/audio/Vieux Farka Touré - Savanne.mp3",
+        "source": "deezer",
+        "duration": 316
+      },
+      {
+        "trackName": "Diarabi",
+        "previewUrl": "data/artists/audio/Vieux Farka Touré - Diarabi.mp3",
+        "source": "deezer",
+        "duration": 301
+      },
+      {
+        "trackName": "Tamalla",
+        "previewUrl": "data/artists/audio/Vieux Farka Touré - Tamalla.mp3",
+        "source": "deezer",
+        "duration": 355
+      },
+      {
+        "trackName": "Ali Hala Abada",
+        "previewUrl": "data/artists/audio/Vieux Farka Touré - Ali Hala Abada.mp3",
+        "source": "deezer",
+        "duration": 302
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Broadside Hacks Presents: A Celebration of the Incredible String Band": {
+    "bio": "Broadside Hacks are a collective, record label and promoter, who serve to bridge the gap between established folk artists and institutions in the UK with new artists working in creative ways to explore the genre.",
+    "image": "data/artists/images/Broadside Hacks Presents A Celebration of the Incredible String Band.jpeg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ex-Easter Island Head": {
+    "bio": "One of Britain’s most experimental bands, Ex-Easter Island Head hail from Liverpool and will use literally anything to make music – the insides of a mobile phone, fishing lines, sauce sachets (probably!), you name it, they’ll somehow thrum it into an eerie, shimmering piece of music that expands to reverberate right through you.",
+    "image": "data/artists/images/Ex-Easter Island Head.jpg",
+    "tracks": [
+      {
+        "trackName": "Norther",
+        "previewUrl": "data/artists/audio/Ex-Easter Island Head - Norther.mp3",
+        "source": "deezer",
+        "duration": 398
+      },
+      {
+        "trackName": "Magnetic Language",
+        "previewUrl": "data/artists/audio/Ex-Easter Island Head - Magnetic Language.mp3",
+        "source": "deezer",
+        "duration": 333
+      },
+      {
+        "trackName": "Easter",
+        "previewUrl": "data/artists/audio/Ex-Easter Island Head - Easter.mp3",
+        "source": "deezer",
+        "duration": 224
+      },
+      {
+        "trackName": "Ten Bells",
+        "previewUrl": "data/artists/audio/Ex-Easter Island Head - Ten Bells.mp3",
+        "source": "deezer",
+        "duration": 220
+      },
+      {
+        "trackName": "Six Sticks",
+        "previewUrl": "data/artists/audio/Ex-Easter Island Head - Six Sticks.mp3",
+        "source": "deezer",
+        "duration": 331
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Truman Sinclair": {
+    "bio": "Truman Sinclair blends heart-on-sleeve emo with LA-flecked folk, channelling DIY grit into widescreen ambition. After forming cult band Frat Mouse at 19 and playing 300+ shows, he’s stepped out solo withAmerican Recordings– a raw, home-recorded debut full of melodic gut-punches, cathartic hooks, and the urgency of someone whoreallymeans it.",
+    "image": "data/artists/images/Truman Sinclair.jpg",
+    "tracks": [
+      {
+        "trackName": "Chicago Flood",
+        "previewUrl": "data/artists/audio/Truman Sinclair - Chicago Flood.mp3",
+        "source": "deezer",
+        "duration": 123
+      },
+      {
+        "trackName": "Gold Star",
+        "previewUrl": "data/artists/audio/Truman Sinclair - Gold Star.mp3",
+        "source": "deezer",
+        "duration": 181
+      },
+      {
+        "trackName": "What's On Your Mind?",
+        "previewUrl": "data/artists/audio/Truman Sinclair - What's On Your Mind.mp3",
+        "source": "deezer",
+        "duration": 193
+      },
+      {
+        "trackName": "Joel Roberts",
+        "previewUrl": "data/artists/audio/Truman Sinclair - Joel Roberts.mp3",
+        "source": "deezer",
+        "duration": 251
+      },
+      {
+        "trackName": "Great Big Horse",
+        "previewUrl": "data/artists/audio/Truman Sinclair - Great Big Horse.mp3",
+        "source": "deezer",
+        "duration": 171
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Daisy Rickman": {
+    "bio": "The rich-voiced Daisy Rickman weaves the spiritual history of her native Cornwall into folk songs that strike a chord regardless of your geography. On a canvas of fingerpicked guitar (“sometimes delicate, sometimes yomping along at a druidic clip”), she creates hypnotic songs that feel like spells, speaking to something ancient and unknown.",
+    "image": "data/artists/images/Daisy Rickman.jpg",
+    "tracks": [
+      {
+        "trackName": "Sunflowers of Your Mind",
+        "previewUrl": "data/artists/audio/Daisy Rickman - Sunflowers of Your Mind.mp3",
+        "source": "deezer",
+        "duration": 205
+      },
+      {
+        "trackName": "Falling Through the Rising Sun",
+        "previewUrl": "data/artists/audio/Daisy Rickman - Falling Through the Rising Sun.mp3",
+        "source": "deezer",
+        "duration": 261
+      },
+      {
+        "trackName": "Bleujen an Howl",
+        "previewUrl": "data/artists/audio/Daisy Rickman - Bleujen an Howl.mp3",
+        "source": "deezer",
+        "duration": 358
+      },
+      {
+        "trackName": "Golden Seeds",
+        "previewUrl": "data/artists/audio/Daisy Rickman - Golden Seeds.mp3",
+        "source": "deezer",
+        "duration": 241
+      },
+      {
+        "trackName": "Howlsedhesow",
+        "previewUrl": "data/artists/audio/Daisy Rickman - Howlsedhesow.mp3",
+        "source": "deezer",
+        "duration": 170
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Hayden Pedigo": {
+    "bio": "A Lynchian bid for city council and thoughtful, expansive acoustic guitar music inspired by the vastness of the Texan landscape don’t always go hand-in-hand, but Hayden Pedigo contains multitudes. Hailing from Amarillo, Texas, his gently picked guitar compositions seek the feeling of infinity he gets when he looks out across the horizon, always with “a glowing emotional core.”",
+    "image": "data/artists/images/Hayden Pedigo.jpg",
+    "tracks": [
+      {
+        "trackName": "Long Pond Lily",
+        "previewUrl": "data/artists/audio/Hayden Pedigo - Long Pond Lily.mp3",
+        "source": "deezer",
+        "duration": 266
+      },
+      {
+        "trackName": "I'll Be Waving As You Drive Away",
+        "previewUrl": "data/artists/audio/Hayden Pedigo - I'll Be Waving As You Drive Away.mp3",
+        "source": "deezer",
+        "duration": 226
+      },
+      {
+        "trackName": "Smoked",
+        "previewUrl": "data/artists/audio/Hayden Pedigo - Smoked.mp3",
+        "source": "deezer",
+        "duration": 318
+      },
+      {
+        "trackName": "When It's Clear",
+        "previewUrl": "data/artists/audio/Hayden Pedigo - When It's Clear.mp3",
+        "source": "deezer",
+        "duration": 304
+      },
+      {
+        "trackName": "Elsewhere",
+        "previewUrl": "data/artists/audio/Hayden Pedigo - Elsewhere.mp3",
+        "source": "deezer",
+        "duration": 328
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jackie-O Motherfucker": {
+    "bio": "The sound of New Weird America, Jackie-O Motherfucker is a loose, ever-changing cast of musicians making music that meanders from freak-folk to free jazz, from space rock to abstract noodling, always with a pleasing warmth and wing-stretching freedom. Songs unspool languidly but often, that “eight-minute running time just flies by in a cloud of creaking strings and dreamy flute notes.”",
+    "image": "data/artists/images/Jackie-O Motherfucker.jpg",
+    "tracks": [
+      {
+        "trackName": "Rockaway",
+        "previewUrl": "data/artists/audio/Jackie-O Motherfucker - Rockaway.mp3",
+        "source": "deezer",
+        "duration": 265
+      },
+      {
+        "trackName": "The Blood of Life (Recorded live in Copenhagen, Denmark)",
+        "previewUrl": "data/artists/audio/Jackie-O Motherfucker - The Blood of Life (Recorded live in Copenhagen, Denmark).mp3",
+        "source": "deezer",
+        "duration": 653
+      },
+      {
+        "trackName": "The Piegon",
+        "previewUrl": "data/artists/audio/Jackie-O Motherfucker - The Piegon.mp3",
+        "source": "deezer",
+        "duration": 635
+      },
+      {
+        "trackName": "She Watch Channel Zero?! (Public Enemy Cover - Recorded live at Cargo, London, UK)",
+        "previewUrl": "data/artists/audio/Jackie-O Motherfucker - She Watch Channel Zero ! (Public Enemy Cover - Recorded live at Cargo, London, UK).mp3",
+        "source": "deezer",
+        "duration": 949
+      },
+      {
+        "trackName": "The Louder Roared the Sea (Recorded live at Cargo, London, UK)",
+        "previewUrl": "data/artists/audio/Jackie-O Motherfucker - The Louder Roared the Sea (Recorded live at Cargo, London, UK).mp3",
+        "source": "deezer",
+        "duration": 802
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Shovel Dance Collective": {
+    "bio": "You might expect something called “Shovel Dance Collective” to be a purveyor of sweaty club music but you couldn’t be more wrong: the nine-piece proto-orchestra creates folk so traditional it draws on ancient history and the hidden stories sewn into the hems of the music of our ancestors.“This is not folk music as a twee frolic. This is traditional folk music… reappearing because the times demand it, ready to take a stand.”",
+    "image": "data/artists/images/Shovel Dance Collective.jpeg",
+    "tracks": [
+      {
+        "trackName": "Abbots Bromley Horn Dance / The Worms Crept Out",
+        "previewUrl": "data/artists/audio/Shovel Dance Collective - Abbots Bromley Horn Dance The Worms Crept Out.mp3",
+        "source": "deezer",
+        "duration": 653
+      },
+      {
+        "trackName": "Kissing's Nae Sin / Newcastle / Portsmouth (Come, Come, My Brave Boys)",
+        "previewUrl": "data/artists/audio/Shovel Dance Collective - Kissing's Nae Sin Newcastle Portsmouth (Come, Come, My Brave Boys).mp3",
+        "source": "deezer",
+        "duration": 425
+      },
+      {
+        "trackName": "Georgie",
+        "previewUrl": "data/artists/audio/Shovel Dance Collective - Georgie.mp3",
+        "source": "deezer",
+        "duration": 266
+      },
+      {
+        "trackName": "The Grey Cock",
+        "previewUrl": "data/artists/audio/Shovel Dance Collective - The Grey Cock.mp3",
+        "source": "deezer",
+        "duration": 505
+      },
+      {
+        "trackName": "II: In Charlestown there Dwelled a Lass",
+        "previewUrl": "data/artists/audio/Shovel Dance Collective - II In Charlestown there Dwelled a Lass.mp3",
+        "source": "deezer",
+        "duration": 370
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Rogê": {
+    "bio": "A Latin Grammy-nominated torchbearer of Brazilian popular music, Rogê blends sun-soaked samba with soulful resilience. Now LA-based, his Verocai-arranged albumCURYMANchannels joy, redemption, and resistance. A vibrant soundtrack for new beginnings, produced by Thomas Brenneck (Amy Winehouse, Beyoncé).",
+    "image": "data/artists/images/Rogê.jpg",
+    "tracks": [
+      {
+        "trackName": "The Gambler",
+        "previewUrl": "data/artists/audio/Rogê - The Gambler.mp3",
+        "source": "deezer",
+        "duration": 212
+      },
+      {
+        "trackName": "Islands In the Stream",
+        "previewUrl": "data/artists/audio/Rogê - Islands In the Stream.mp3",
+        "source": "deezer",
+        "duration": 249
+      },
+      {
+        "trackName": "Coward Of The County",
+        "previewUrl": "data/artists/audio/Rogê - Coward Of The County.mp3",
+        "source": "deezer",
+        "duration": 260
+      },
+      {
+        "trackName": "Lady",
+        "previewUrl": "data/artists/audio/Rogê - Lady.mp3",
+        "source": "deezer",
+        "duration": 231
+      },
+      {
+        "trackName": "Lucille",
+        "previewUrl": "data/artists/audio/Rogê - Lucille.mp3",
+        "source": "deezer",
+        "duration": 216
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ustad Noor Bakhsh": {
+    "bio": "Balochistan’s electric Benju maestro blends centuries-old traditions with global influences. From Persian and Kurdish tunes to Bollywood and bird-song-inspired originals, his hypnotic polyrhythms and melodic flair recall Ali Farka Touré. Debut albumJingulcaptures a sound both deeply rooted and gloriously borderless.",
+    "image": "data/artists/images/Ustad Noor Bakhsh.jpg",
+    "tracks": [
+      {
+        "trackName": "Jingul",
+        "previewUrl": "data/artists/audio/Ustad Noor Bakhsh - Jingul.mp3",
+        "source": "deezer",
+        "duration": 229
+      },
+      {
+        "trackName": "Bundar Nari",
+        "previewUrl": "data/artists/audio/Ustad Noor Bakhsh - Bundar Nari.mp3",
+        "source": "deezer",
+        "duration": 192
+      },
+      {
+        "trackName": "Maanj",
+        "previewUrl": "data/artists/audio/Ustad Noor Bakhsh - Maanj.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "Kalam Lolo",
+        "previewUrl": "data/artists/audio/Ustad Noor Bakhsh - Kalam Lolo.mp3",
+        "source": "deezer",
+        "duration": 281
+      },
+      {
+        "trackName": "Shahbaz Qalandar",
+        "previewUrl": "data/artists/audio/Ustad Noor Bakhsh - Shahbaz Qalandar.mp3",
+        "source": "deezer",
+        "duration": 211
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "The Sophs": {
+    "bio": "Recent Rough Trade signees The Sophs are a thrillingly raw, genre-spanning 6-piece from LA. They were signed after their lead singer, Ethan Ramon, cold emailed a demo to the label’s founder, Geoff Travis, that impressed his team so much they brought the band on board almost immediately. They’ve only got one song out (“SWEAT”) and if you haven’t heard it yet, do yourself a favour and take 3:33 out of your day to put that right before adding them somewhere near the top of your EOTR2025 must-sees list.",
+    "image": "data/artists/images/The Sophs.jpg",
+    "tracks": [
+      {
+        "trackName": "SWEAT",
+        "previewUrl": "data/artists/audio/The Sophs - SWEAT.mp3",
+        "source": "deezer",
+        "duration": 213
+      },
+      {
+        "trackName": "DEATH IN THE FAMILY",
+        "previewUrl": "data/artists/audio/The Sophs - DEATH IN THE FAMILY.mp3",
+        "source": "deezer",
+        "duration": 220
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Getdown Services": {
+    "bio": "Josh Law and Ben Sadler used to sit next to each other in maths, and somehow you can hearthat in their music – messing about at the back of class instead of learning about Pythagoras’ theorem. With a hefty sense of humour about the world, their spoken word rants trudge over grooves that translate into electrically silly live shows.",
+    "image": "data/artists/images/Getdown Services.jpg",
+    "tracks": [
+      {
+        "trackName": "Dog Dribble",
+        "previewUrl": "data/artists/audio/Getdown Services - Dog Dribble.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Don't Talk (Put Your Head On My Shoulder)",
+        "previewUrl": "data/artists/audio/Getdown Services - Don't Talk (Put Your Head On My Shoulder).mp3",
+        "source": "deezer",
+        "duration": 220
+      },
+      {
+        "trackName": "Cream Of The Crop",
+        "previewUrl": "data/artists/audio/Getdown Services - Cream Of The Crop.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "Head Down For The Conversation",
+        "previewUrl": "data/artists/audio/Getdown Services - Head Down For The Conversation.mp3",
+        "source": "deezer",
+        "duration": 238
+      },
+      {
+        "trackName": "Chrysalis",
+        "previewUrl": "data/artists/audio/Getdown Services - Chrysalis.mp3",
+        "source": "deezer",
+        "duration": 208
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jerron Paxton": {
+    "bio": "There are relatively few musicians today drawing on the sounds of pre-war blues and jazz: Jerron Paxton, though, sounds like he could have time-travelled from a session with Fats Waller or Bessie Smith. Paxton plays everything – banjo, piano, fiddle, harmonica, Cajun accordion, violin and more – alongside his throaty vocal, homaging the blues of the 20s and 30s in songs about weed and girls who won’t sleep with him.",
+    "image": "data/artists/images/Jerron Paxton.jpg",
+    "tracks": [
+      {
+        "trackName": "So Much Weed",
+        "previewUrl": "data/artists/audio/Jerron Paxton - So Much Weed.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Things Done Changed",
+        "previewUrl": "data/artists/audio/Jerron Paxton - Things Done Changed.mp3",
+        "source": "deezer",
+        "duration": 315
+      },
+      {
+        "trackName": "Motherless Child Blues",
+        "previewUrl": "data/artists/audio/Jerron Paxton - Motherless Child Blues.mp3",
+        "source": "deezer",
+        "duration": 384
+      },
+      {
+        "trackName": "Brown Bear Blues",
+        "previewUrl": "data/artists/audio/Jerron Paxton - Brown Bear Blues.mp3",
+        "source": "deezer",
+        "duration": 244
+      },
+      {
+        "trackName": "Oxtail Blues",
+        "previewUrl": "data/artists/audio/Jerron Paxton - Oxtail Blues.mp3",
+        "source": "deezer",
+        "duration": 188
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Man / Woman / Chainsaw": {
+    "bio": "Get ready for some big, joyful noise from Man/Woman/Chainsaw. The unpredictable London art-rock five-piece are chaos incarnate, their celebratory but intense songs as fierce and confident as their band name. “We thrive on the thin line between pretty and noisy,” they say – the line may be thin, but they stomp down it with gusto.",
+    "image": "data/artists/images/Man Woman Chainsaw.jpg",
+    "tracks": [
+      {
+        "trackName": "Adam & Steve",
+        "previewUrl": "data/artists/audio/Man Woman Chainsaw - Adam & Steve.mp3",
+        "source": "deezer",
+        "duration": 150
+      },
+      {
+        "trackName": "MadDog",
+        "previewUrl": "data/artists/audio/Man Woman Chainsaw - MadDog.mp3",
+        "source": "deezer",
+        "duration": 242
+      },
+      {
+        "trackName": "What Lucy Found There",
+        "previewUrl": "data/artists/audio/Man Woman Chainsaw - What Lucy Found There.mp3",
+        "source": "deezer",
+        "duration": 187
+      },
+      {
+        "trackName": "Ode To Clio",
+        "previewUrl": "data/artists/audio/Man Woman Chainsaw - Ode To Clio.mp3",
+        "source": "deezer",
+        "duration": 197
+      },
+      {
+        "trackName": "The Boss",
+        "previewUrl": "data/artists/audio/Man Woman Chainsaw - The Boss.mp3",
+        "source": "deezer",
+        "duration": 178
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jim Ghedi": {
+    "bio": "Sheffield-based folk guitarist Jim Ghedi is part of the new generation of folk artists with a healthy respect for tradition but a sense of doing things their own way. His latest works are brooding – even occasionally electronic – with huge drums, devastating vocals and expansive arrangements that hint at the coming apocalypse.",
+    "image": "data/artists/images/Jim Ghedi.png",
+    "tracks": [
+      {
+        "trackName": "Wasteland",
+        "previewUrl": "data/artists/audio/Jim Ghedi - Wasteland.mp3",
+        "source": "deezer",
+        "duration": 287
+      },
+      {
+        "trackName": "Swale Song",
+        "previewUrl": "data/artists/audio/Jim Ghedi - Swale Song.mp3",
+        "source": "deezer",
+        "duration": 249
+      },
+      {
+        "trackName": "The Earls of Errol",
+        "previewUrl": "data/artists/audio/Jim Ghedi - The Earls of Errol.mp3",
+        "source": "deezer",
+        "duration": 286
+      },
+      {
+        "trackName": "Just A Note",
+        "previewUrl": "data/artists/audio/Jim Ghedi - Just A Note.mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "Old Stones",
+        "previewUrl": "data/artists/audio/Jim Ghedi - Old Stones.mp3",
+        "source": "deezer",
+        "duration": 229
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Rizan Said": {
+    "bio": "Rizan Said is a legendary Syrian composer, musician and producer known for his high-energy dabke dance music. His acclaimed solo albums,The King of KeyboardandKing of Keyboards Vol. 2, have brought Syria’s electrifying wedding sounds to European stages, keeping festival crowds dancing into the early hours.",
+    "image": "data/artists/images/Rizan Said.jpg",
+    "tracks": [
+      {
+        "trackName": "The Impossible Arab Kurd",
+        "previewUrl": "data/artists/audio/Rizan Said - The Impossible Arab Kurd.mp3",
+        "source": "deezer",
+        "duration": 518
+      },
+      {
+        "trackName": "High Tension Zamer",
+        "previewUrl": "data/artists/audio/Rizan Said - High Tension Zamer.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "The Man Who Toured The World",
+        "previewUrl": "data/artists/audio/Rizan Said - The Man Who Toured The World.mp3",
+        "source": "deezer",
+        "duration": 408
+      },
+      {
+        "trackName": "When Vans Turn Into Clubs",
+        "previewUrl": "data/artists/audio/Rizan Said - When Vans Turn Into Clubs.mp3",
+        "source": "deezer",
+        "duration": 241
+      },
+      {
+        "trackName": "Cosmopolitan Hacha",
+        "previewUrl": "data/artists/audio/Rizan Said - Cosmopolitan Hacha.mp3",
+        "source": "deezer",
+        "duration": 374
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "C.O.F.F.I.N": {
+    "bio": "Iconic Aussie punk band C.O.F.F.I.N. (Children of Finland Fighting in Norway) deal in hard-biting, beer-swilling, sweat-flecked rock. Guitars howl and pints fly during their fizzing live shows with a relentless energy fuelled by anger at the state of the world as much as it is a desire to party hard.",
+    "image": "data/artists/images/C.O.F.F.I.N.jpg",
+    "tracks": [
+      {
+        "trackName": "Fast Love",
+        "previewUrl": "data/artists/audio/C.O.F.F.I.N - Fast Love.mp3",
+        "source": "deezer",
+        "duration": 215
+      },
+      {
+        "trackName": "King Luke",
+        "previewUrl": "data/artists/audio/C.O.F.F.I.N - King Luke.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Furnace",
+        "previewUrl": "data/artists/audio/C.O.F.F.I.N - Furnace.mp3",
+        "source": "deezer",
+        "duration": 297
+      },
+      {
+        "trackName": "Done by the Dogs",
+        "previewUrl": "data/artists/audio/C.O.F.F.I.N - Done by the Dogs.mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "People And Their Stories",
+        "previewUrl": "data/artists/audio/C.O.F.F.I.N - People And Their Stories.mp3",
+        "source": "deezer",
+        "duration": 155
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mary In The Junkyard": {
+    "bio": "Much-hyped London trio Mary In The Junkyard are absolutely deserving of the buzz. Making witchy, immersive rock that spirals like a charmed snake, they’ve won adoring fans through a relentless gigging schedule (they were mainstays at Brixton’s Windmill for a while) and a formidable live show. The last time they joined us (2023), Loud And Quiet called them “the quintessential EOTR band” – time to find out if they’re right.",
+    "image": "data/artists/images/Mary In The Junkyard.jpg",
+    "tracks": [
+      {
+        "trackName": "ghost",
+        "previewUrl": "data/artists/audio/Mary In The Junkyard - ghost.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "this is my california",
+        "previewUrl": "data/artists/audio/Mary In The Junkyard - this is my california.mp3",
+        "source": "deezer",
+        "duration": 298
+      },
+      {
+        "trackName": "Tuesday",
+        "previewUrl": "data/artists/audio/Mary In The Junkyard - Tuesday.mp3",
+        "source": "deezer",
+        "duration": 299
+      },
+      {
+        "trackName": "drains",
+        "previewUrl": "data/artists/audio/Mary In The Junkyard - drains.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Swamp Dream 3",
+        "previewUrl": "data/artists/audio/Mary In The Junkyard - Swamp Dream 3.mp3",
+        "source": "deezer",
+        "duration": 269
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Dame Area": {
+    "bio": "Barcelona electro-punk duo Dame Area never play the same set twice. They’ve developed a musical style they call “tribal wave”, which mixes live percussion, industrialism, Italian and Spanish influences into a big noisy stew that “sits somewhere between EBM (electronic body music), post-punk and techno, with shades of flamenco”. It is not recommended listening during a headache: but during a festival, unmissable.",
+    "image": "data/artists/images/Dame Area.jpg",
+    "tracks": [
+      {
+        "trackName": "Si No Es Hoy Cuándo Es",
+        "previewUrl": "data/artists/audio/Dame Area - Si No Es Hoy Cuándo Es.mp3",
+        "source": "deezer",
+        "duration": 332
+      },
+      {
+        "trackName": "Devoción",
+        "previewUrl": "data/artists/audio/Dame Area - Devoción.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Striscia",
+        "previewUrl": "data/artists/audio/Dame Area - Striscia.mp3",
+        "source": "deezer",
+        "duration": 288
+      },
+      {
+        "trackName": "Si No Eres Nada Puedes Ser Todo",
+        "previewUrl": "data/artists/audio/Dame Area - Si No Eres Nada Puedes Ser Todo.mp3",
+        "source": "deezer",
+        "duration": 155
+      },
+      {
+        "trackName": "Urlo Di Guerra",
+        "previewUrl": "data/artists/audio/Dame Area - Urlo Di Guerra.mp3",
+        "source": "deezer",
+        "duration": 178
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mandy, Indiana": {
+    "bio": "You can sort of tell that Mandy, Indiana’s 2023 masterpiecei’ve seen a waywas recorded, in part, in caves and crypts: it’s dripping in unsettling, unrecognisable sounds and pummelling, disorienting rhythms. Though you could describe it as post-punk, industrial or even something a bit like techno, their ferocious French-language noise rock isn’t quite like anything else out there.",
+    "image": "data/artists/images/Mandy, Indiana.jpg",
+    "tracks": [
+      {
+        "trackName": "Pinking Shears",
+        "previewUrl": "data/artists/audio/Mandy, Indiana - Pinking Shears.mp3",
+        "source": "deezer",
+        "duration": 152
+      },
+      {
+        "trackName": "All the Same (Mandy, Indiana Remix)",
+        "previewUrl": "data/artists/audio/Mandy, Indiana - All the Same (Mandy, Indiana Remix).mp3",
+        "source": "deezer",
+        "duration": 271
+      },
+      {
+        "trackName": "Alien 3 (Daniel Avery Remix)",
+        "previewUrl": "data/artists/audio/Mandy, Indiana - Alien 3 (Daniel Avery Remix).mp3",
+        "source": "deezer",
+        "duration": 329
+      },
+      {
+        "trackName": "Alien 3",
+        "previewUrl": "data/artists/audio/Mandy, Indiana - Alien 3.mp3",
+        "source": "deezer",
+        "duration": 377
+      },
+      {
+        "trackName": "Injury Detail",
+        "previewUrl": "data/artists/audio/Mandy, Indiana - Injury Detail.mp3",
+        "source": "deezer",
+        "duration": 257
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ducks Ltd.": {
+    "bio": "Rollicking along at a fantastic pace, Ducks Ltd’s buzzing jangle-pop rarely lets the energy lag. The Toronto-based two-piece mix reverb-y vocals with tight, metallic guitars and on 2024’sHarm’s Wayare concerned with how hard it is to live in a world that feels like it’s about to end. “A record overflowing with existential malaise and anxious energy.”",
+    "image": "data/artists/images/Ducks Ltd..jpg",
+    "tracks": [
+      {
+        "trackName": "18 Cigarettes",
+        "previewUrl": "data/artists/audio/Ducks Ltd. - 18 Cigarettes.mp3",
+        "source": "deezer",
+        "duration": 193
+      },
+      {
+        "trackName": "Train Full of Gasoline",
+        "previewUrl": "data/artists/audio/Ducks Ltd. - Train Full of Gasoline.mp3",
+        "source": "deezer",
+        "duration": 170
+      },
+      {
+        "trackName": "Grand Final Day",
+        "previewUrl": "data/artists/audio/Ducks Ltd. - Grand Final Day.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Head On",
+        "previewUrl": "data/artists/audio/Ducks Ltd. - Head On.mp3",
+        "source": "deezer",
+        "duration": 158
+      },
+      {
+        "trackName": "A Girl, Running",
+        "previewUrl": "data/artists/audio/Ducks Ltd. - A Girl, Running.mp3",
+        "source": "deezer",
+        "duration": 177
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Six Organs of Admittance": {
+    "bio": "Ben Chasny’s music as Six Organs of Admittance is largely guitar-based but amid his psych-flecked new-folk melodies you’ll find drones, chimes and impossible-to-place percussive elements that you get the feeling could have come from anything, anywhere. Tracks are unpredictable but comforting, woven from textures that are soothing but alien.",
+    "image": "data/artists/images/Six Organs of Admittance.jpg",
+    "tracks": [
+      {
+        "trackName": "Words For Two",
+        "previewUrl": "data/artists/audio/Six Organs of Admittance - Words For Two.mp3",
+        "source": "deezer",
+        "duration": 100
+      },
+      {
+        "trackName": "Elk River",
+        "previewUrl": "data/artists/audio/Six Organs of Admittance - Elk River.mp3",
+        "source": "deezer",
+        "duration": 191
+      },
+      {
+        "trackName": "The Night Knows Nothing at All (2019 Remaster)",
+        "previewUrl": "data/artists/audio/Six Organs of Admittance - The Night Knows Nothing at All (2019 Remaster).mp3",
+        "source": "deezer",
+        "duration": 223
+      },
+      {
+        "trackName": "When You Finally Return",
+        "previewUrl": "data/artists/audio/Six Organs of Admittance - When You Finally Return.mp3",
+        "source": "deezer",
+        "duration": 150
+      },
+      {
+        "trackName": "Two Forms Moving",
+        "previewUrl": "data/artists/audio/Six Organs of Admittance - Two Forms Moving.mp3",
+        "source": "deezer",
+        "duration": 280
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Daraa Tribes": {
+    "bio": "From Morocco’s Daraa Valley, Next Wave winner Daraa Tribes, blend the musical traditions of five tribes – Amazigh, Aarib, Lkaaba, Regaga, and Gnawa – into a hypnotic sound rooted in unity. Earthy percussion, soulful vocals, and desert blues guitar create a groove that pulses with history.",
+    "image": "data/artists/images/Daraa Tribes.jpeg",
+    "tracks": [
+      {
+        "trackName": "Koumbani",
+        "previewUrl": "data/artists/audio/Daraa Tribes - Koumbani.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "Yogi Biha",
+        "previewUrl": "data/artists/audio/Daraa Tribes - Yogi Biha.mp3",
+        "source": "deezer",
+        "duration": 230
+      },
+      {
+        "trackName": "Sebar",
+        "previewUrl": "data/artists/audio/Daraa Tribes - Sebar.mp3",
+        "source": "deezer",
+        "duration": 305
+      },
+      {
+        "trackName": "Huria",
+        "previewUrl": "data/artists/audio/Daraa Tribes - Huria.mp3",
+        "source": "deezer",
+        "duration": 334
+      },
+      {
+        "trackName": "Rohal",
+        "previewUrl": "data/artists/audio/Daraa Tribes - Rohal.mp3",
+        "source": "deezer",
+        "duration": 293
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "The Orchestra (For Now)": {
+    "bio": "Bursting forth from the south London Windmill scene, The Orchestra (For Now)’s panicked melodies, swooning strings, and art-rock breakdowns sound like the work of a much more established act. Their first single, the 8-minute “Wake Robin”, was inspired by their formidable live show – they make a triumphant return to EOTR this year after their debut in 2024.",
+    "image": "data/artists/images/The Orchestra (For Now).jpg",
+    "tracks": [
+      {
+        "trackName": "Skins",
+        "previewUrl": "data/artists/audio/The Orchestra (For Now) - Skins.mp3",
+        "source": "deezer",
+        "duration": 260
+      },
+      {
+        "trackName": "The Strip",
+        "previewUrl": "data/artists/audio/The Orchestra (For Now) - The Strip.mp3",
+        "source": "deezer",
+        "duration": 262
+      },
+      {
+        "trackName": "Wake Robin",
+        "previewUrl": "data/artists/audio/The Orchestra (For Now) - Wake Robin.mp3",
+        "source": "deezer",
+        "duration": 498
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Gina Birch & The Unreasonables": {
+    "bio": "Since co-founding The Raincoats in 1977, Gina Birch has blazed her own path, melding punk, pop, and conceptual art into a career of fearless creativity. From the first Sex Pistols gig to New Order videos and MoMA performances, she’s been a cult hero of radical expression, defying expectations at every turn.",
+    "image": "data/artists/images/Gina Birch & The Unreasonables.jpg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Squid": {
+    "bio": "Squid bend post-punk, krautrock and electronic chaos into something totally their own. Led by Ollie Judge’s frantic drums and sharp vocals, they shapeshift with every new release. After the eerie heights ofO Monolith, they return to End of the Road with more noise, more questions, and more power.",
+    "image": "data/artists/images/Squid.jpeg",
+    "tracks": [
+      {
+        "trackName": "G.S.K.",
+        "previewUrl": "data/artists/audio/Squid - G.S.K..mp3",
+        "source": "deezer",
+        "duration": 190
+      },
+      {
+        "trackName": "Houseplants",
+        "previewUrl": "data/artists/audio/Squid - Houseplants.mp3",
+        "source": "deezer",
+        "duration": 258
+      },
+      {
+        "trackName": "Crispy Skin",
+        "previewUrl": "data/artists/audio/Squid - Crispy Skin.mp3",
+        "source": "deezer",
+        "duration": 379
+      },
+      {
+        "trackName": "Building 650",
+        "previewUrl": "data/artists/audio/Squid - Building 650.mp3",
+        "source": "deezer",
+        "duration": 231
+      },
+      {
+        "trackName": "Match Bet",
+        "previewUrl": "data/artists/audio/Squid - Match Bet.mp3",
+        "source": "deezer",
+        "duration": 258
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Greg Freeman": {
+    "bio": "Greg Freeman’s 2022 debut albumI Looked Outhas been out for nearly three years and has slowly trickled into cultural consciousness. It’s getting a re-release this year, offering a chance to listen to its sparse, tundra-like songs with fresh ears, feeling the chill of Freeman’s native Vermont in the air. “Pretty in a gnarly, wounded way”, as Paste describes it, his indie twang melds with deep-felt emotions in aSongs:Ohiakind of way.",
+    "image": "data/artists/images/Greg Freeman.png",
+    "tracks": [
+      {
+        "trackName": "Salesman",
+        "previewUrl": "data/artists/audio/Greg Freeman - Salesman.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Point and Shoot",
+        "previewUrl": "data/artists/audio/Greg Freeman - Point and Shoot.mp3",
+        "source": "deezer",
+        "duration": 185
+      },
+      {
+        "trackName": "Burnover",
+        "previewUrl": "data/artists/audio/Greg Freeman - Burnover.mp3",
+        "source": "deezer",
+        "duration": 364
+      },
+      {
+        "trackName": "Gallic Shrug",
+        "previewUrl": "data/artists/audio/Greg Freeman - Gallic Shrug.mp3",
+        "source": "deezer",
+        "duration": 290
+      },
+      {
+        "trackName": "Curtain",
+        "previewUrl": "data/artists/audio/Greg Freeman - Curtain.mp3",
+        "source": "deezer",
+        "duration": 399
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Miso Extra": {
+    "bio": "Welcome to the Misoverse: an exhilarating new existence whereindie, jazz, film soundtracks, hyperpop and hip-hop are all in cahoots.Ruling (benevolently) over it all is Miso Extra, whose pop-leaning solo project draws influence from everywhere to create a day-glo world of good vibes, huge tunes and nice times. When they worked together on “Good Kisses”, Joseph Mount of Metronomy declared her “the future” – and who are we to argue?",
+    "image": "data/artists/images/Miso Extra.jpg",
+    "tracks": [
+      {
+        "trackName": "1013",
+        "previewUrl": "data/artists/audio/Miso Extra - 1013.mp3",
+        "source": "deezer",
+        "duration": 154
+      },
+      {
+        "trackName": "POP",
+        "previewUrl": "data/artists/audio/Miso Extra - POP.mp3",
+        "source": "deezer",
+        "duration": 157
+      },
+      {
+        "trackName": "Space Junk",
+        "previewUrl": "data/artists/audio/Miso Extra - Space Junk.mp3",
+        "source": "deezer",
+        "duration": 129
+      },
+      {
+        "trackName": "Ghostly",
+        "previewUrl": "data/artists/audio/Miso Extra - Ghostly.mp3",
+        "source": "deezer",
+        "duration": 203
+      },
+      {
+        "trackName": "Love Train",
+        "previewUrl": "data/artists/audio/Miso Extra - Love Train.mp3",
+        "source": "deezer",
+        "duration": 149
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Cryogeyser": {
+    "bio": "Cryogeyser’s sound is all emotion and atmosphere – shoegaze haze, grunge weight, and trip-hop shimmer. Their self-titled third album floats from heavy drones to whispered vulnerability. Back after four years, they’re heavier, dreamier, and more expansive than ever.",
+    "image": "data/artists/images/Cryogeyser.jpg",
+    "tracks": [
+      {
+        "trackName": "Leach",
+        "previewUrl": "data/artists/audio/Cryogeyser - Leach.mp3",
+        "source": "deezer",
+        "duration": 233
+      },
+      {
+        "trackName": "Mountain",
+        "previewUrl": "data/artists/audio/Cryogeyser - Mountain.mp3",
+        "source": "deezer",
+        "duration": 179
+      },
+      {
+        "trackName": "Livia",
+        "previewUrl": "data/artists/audio/Cryogeyser - Livia.mp3",
+        "source": "deezer",
+        "duration": 254
+      },
+      {
+        "trackName": "Sorry",
+        "previewUrl": "data/artists/audio/Cryogeyser - Sorry.mp3",
+        "source": "deezer",
+        "duration": 177
+      },
+      {
+        "trackName": "Stargirl",
+        "previewUrl": "data/artists/audio/Cryogeyser - Stargirl.mp3",
+        "source": "deezer",
+        "duration": 197
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Eva May": {
+    "bio": "Eva May’s music floats between intimate piano ballads and lush, layered harmonies shaped by her choir-singing youth. Her debut single, “Where Does the Time Go”, is nostalgic, sincere, and spellbinding.",
+    "image": "data/artists/images/Eva May.jpeg",
+    "tracks": [
+      {
+        "trackName": "Where Does The Time Go",
+        "previewUrl": "data/artists/audio/Eva May - Where Does The Time Go.mp3",
+        "source": "deezer",
+        "duration": 209
+      },
+      {
+        "trackName": "I Am Done",
+        "previewUrl": "data/artists/audio/Eva May - I Am Done.mp3",
+        "source": "deezer",
+        "duration": 128
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Rubie": {
+    "bio": "Next Wave winner, Rubie, is a Glasgow-based artist, producer, and profound storyteller who’s been gaining recognition beyond the queer underground for her intricate balladry, polymetric alt-pop and emotionally stirring performances.",
+    "image": "data/artists/images/Rubie.jpg",
+    "tracks": [
+      {
+        "trackName": "To Change",
+        "previewUrl": "data/artists/audio/Rubie - To Change.mp3",
+        "source": "deezer",
+        "duration": 218
+      },
+      {
+        "trackName": "Death by Catgirl",
+        "previewUrl": "data/artists/audio/Rubie - Death by Catgirl.mp3",
+        "source": "deezer",
+        "duration": 187
+      },
+      {
+        "trackName": "To Be Amplified",
+        "previewUrl": "data/artists/audio/Rubie - To Be Amplified.mp3",
+        "source": "deezer",
+        "duration": 465
+      },
+      {
+        "trackName": "A Tall Order",
+        "previewUrl": "data/artists/audio/Rubie - A Tall Order.mp3",
+        "source": "deezer",
+        "duration": 309
+      },
+      {
+        "trackName": "Whole",
+        "previewUrl": "data/artists/audio/Rubie - Whole.mp3",
+        "source": "deezer",
+        "duration": 363
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Makeshift Art Bar": {
+    "bio": "Belfast four-piece Makeshift Art Bar deal in tension: grinding basslines, slashing guitars, and vocals that teeter between fury and frenzy. Their debut EP,Lackluster Writing Makes Fundamental Reading,is a jagged, cathartic ride.",
+    "image": "data/artists/images/Makeshift Art Bar.jpeg",
+    "tracks": [
+      {
+        "trackName": "Birthday Party",
+        "previewUrl": "data/artists/audio/Makeshift Art Bar - Birthday Party.mp3",
+        "source": "deezer",
+        "duration": 181
+      },
+      {
+        "trackName": "Notice Me",
+        "previewUrl": "data/artists/audio/Makeshift Art Bar - Notice Me.mp3",
+        "source": "deezer",
+        "duration": 444
+      },
+      {
+        "trackName": "Pass The Parcel",
+        "previewUrl": "data/artists/audio/Makeshift Art Bar - Pass The Parcel.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Bedwetter",
+        "previewUrl": "data/artists/audio/Makeshift Art Bar - Bedwetter.mp3",
+        "source": "deezer",
+        "duration": 326
+      },
+      {
+        "trackName": "Sonic Shelf",
+        "previewUrl": "data/artists/audio/Makeshift Art Bar - Sonic Shelf.mp3",
+        "source": "deezer",
+        "duration": 177
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Joy Orbison": {
+    "bio": "Peter O’Grady has been electrifying dancefloors as Joy Orbison with his mix of house, dubstep, UKG and jungle since 2009. Lauded from his very first single “Hyph Mngo”, his music always has something of the illicit about it, like a pirate radio broadcast you can’t turn off. His latest release,“Flight FM”,was made en route to a festival where he then debuted the track – fingers crossed another banger comes into being on his journey to Larmer Tree Gardens.",
+    "image": "data/artists/images/Joy Orbison.jpg",
+    "tracks": [
+      {
+        "trackName": "Freedom 2",
+        "previewUrl": "data/artists/audio/Joy Orbison - Freedom 2.mp3",
+        "source": "deezer",
+        "duration": 206
+      },
+      {
+        "trackName": "flight fm",
+        "previewUrl": "data/artists/audio/Joy Orbison - flight fm.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Lippy",
+        "previewUrl": "data/artists/audio/Joy Orbison - Lippy.mp3",
+        "source": "deezer",
+        "duration": 175
+      },
+      {
+        "trackName": "flex fm (freddit) feat. Future, Lil Yachty, Playboi Carti",
+        "previewUrl": "data/artists/audio/Joy Orbison - flex fm (freddit) feat. Future, Lil Yachty, Playboi Carti.mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "better",
+        "previewUrl": "data/artists/audio/Joy Orbison - better.mp3",
+        "source": "deezer",
+        "duration": 301
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "The Golden Dregs": {
+    "bio": "Benjamin Woods’ beautiful baritone is back at Larmer Tree Gardens this year with a new album,Godspeedin tow. Warm and dreamy, The Golden Dregs’ music is intense but also intensely reassuring: expanded to a six-piece, the music swells to fill every nook and cranny with its promise of better times to come.",
+    "image": "data/artists/images/The Golden Dregs.jpg",
+    "tracks": [
+      {
+        "trackName": "American Airlines",
+        "previewUrl": "data/artists/audio/The Golden Dregs - American Airlines.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "The Company of Strangers",
+        "previewUrl": "data/artists/audio/The Golden Dregs - The Company of Strangers.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Weight Of It All",
+        "previewUrl": "data/artists/audio/The Golden Dregs - Weight Of It All.mp3",
+        "source": "deezer",
+        "duration": 275
+      },
+      {
+        "trackName": "Linoleum",
+        "previewUrl": "data/artists/audio/The Golden Dregs - Linoleum.mp3",
+        "source": "deezer",
+        "duration": 214
+      },
+      {
+        "trackName": "Heron",
+        "previewUrl": "data/artists/audio/The Golden Dregs - Heron.mp3",
+        "source": "deezer",
+        "duration": 224
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sofie Royer": {
+    "bio": "Austrian-Iranian musician and artist Sofie Royer has turned her hand to lots of things in her time – Viennese opera, French chansons, classical music – and turned each of them into glistening electro-pop. Her high-concept songs often deal in hefty philosophical concepts but are always paired with deceptively simple melodies and beats you can dance to.",
+    "image": "data/artists/images/Sofie Royer.avif",
+    "tracks": [
+      {
+        "trackName": "Feeling Bad Forsyth Street",
+        "previewUrl": "data/artists/audio/Sofie Royer - Feeling Bad Forsyth Street.mp3",
+        "source": "deezer",
+        "duration": 224
+      },
+      {
+        "trackName": "I Forget (I’m So Young)",
+        "previewUrl": "data/artists/audio/Sofie Royer - I Forget (I’m So Young).mp3",
+        "source": "deezer",
+        "duration": 259
+      },
+      {
+        "trackName": "Babydoll",
+        "previewUrl": "data/artists/audio/Sofie Royer - Babydoll.mp3",
+        "source": "deezer",
+        "duration": 252
+      },
+      {
+        "trackName": "Baker Miller Pink",
+        "previewUrl": "data/artists/audio/Sofie Royer - Baker Miller Pink.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Schweden Espresso",
+        "previewUrl": "data/artists/audio/Sofie Royer - Schweden Espresso.mp3",
+        "source": "deezer",
+        "duration": 268
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Takuya Nakamura": {
+    "bio": "Genre-straddling multi-instrumentalist jazz classicist Takuya Nakamura has been pushing musical boundaries for decades. Originally from Tokyo, he moved to the US in 1990 to study under George Russell and has since pursued new sounds and new techniques through his own cosmic music and collaborations with John Cage, Sun Ra Arkestra and Quincy Jones.",
+    "image": "data/artists/images/Takuya Nakamura.jpg",
+    "tracks": [
+      {
+        "trackName": "Sun",
+        "previewUrl": "data/artists/audio/Takuya Nakamura - Sun.mp3",
+        "source": "deezer",
+        "duration": 357
+      },
+      {
+        "trackName": "Liquid Kid",
+        "previewUrl": "data/artists/audio/Takuya Nakamura - Liquid Kid.mp3",
+        "source": "deezer",
+        "duration": 410
+      },
+      {
+        "trackName": "Solar Flame",
+        "previewUrl": "data/artists/audio/Takuya Nakamura - Solar Flame.mp3",
+        "source": "deezer",
+        "duration": 344
+      },
+      {
+        "trackName": "Bonjah",
+        "previewUrl": "data/artists/audio/Takuya Nakamura - Bonjah.mp3",
+        "source": "deezer",
+        "duration": 264
+      },
+      {
+        "trackName": "Caged Bird Flying",
+        "previewUrl": "data/artists/audio/Takuya Nakamura - Caged Bird Flying.mp3",
+        "source": "deezer",
+        "duration": 265
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jasmine 4.T": {
+    "bio": "Signed to Phoebe Bridgers’ Saddest Factory Records, Manchester musician Jasmine.4.T mines a similar vein as her label boss. Echoing vocals hang amid sparse arrangements one minute, guitars crunch to a stomping beat the next – but always underpinned by Jasmine’s gently firm voice spilling intimacies right into your ear.",
+    "image": "data/artists/images/Jasmine 4.T.jpg",
+    "tracks": [
+      {
+        "trackName": "Guy Fawkes Tesco Dissociation",
+        "previewUrl": "data/artists/audio/Jasmine 4.T - Guy Fawkes Tesco Dissociation.mp3",
+        "source": "deezer",
+        "duration": 276
+      },
+      {
+        "trackName": "New Shoes",
+        "previewUrl": "data/artists/audio/Jasmine 4.T - New Shoes.mp3",
+        "source": "deezer",
+        "duration": 209
+      },
+      {
+        "trackName": "You Are The Morning",
+        "previewUrl": "data/artists/audio/Jasmine 4.T - You Are The Morning.mp3",
+        "source": "deezer",
+        "duration": 253
+      },
+      {
+        "trackName": "Best Friend’s House",
+        "previewUrl": "data/artists/audio/Jasmine 4.T - Best Friend’s House.mp3",
+        "source": "deezer",
+        "duration": 86
+      },
+      {
+        "trackName": "Tall Girl",
+        "previewUrl": "data/artists/audio/Jasmine 4.T - Tall Girl.mp3",
+        "source": "deezer",
+        "duration": 98
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Good Looks": {
+    "bio": "The Austin, Texas rock quartet Good Looks are a perfect blend of jangle-pop, heartland indie rock and alt country, pairing catchy hooks with poetic depth to create“kind-hearted and cathartic rock songs”.With their evocative storytelling and shimmering instrumentation, Good Looks have quickly earned a reputation for crafting songs that feel like both a road trip and a reflection on the heart’s most intimate corners.",
+    "image": "data/artists/images/Good Looks.jpg",
+    "tracks": [
+      {
+        "trackName": "If It's Gone",
+        "previewUrl": "data/artists/audio/Good Looks - If It's Gone.mp3",
+        "source": "deezer",
+        "duration": 325
+      },
+      {
+        "trackName": "Walker Lake",
+        "previewUrl": "data/artists/audio/Good Looks - Walker Lake.mp3",
+        "source": "deezer",
+        "duration": 244
+      },
+      {
+        "trackName": "Desert",
+        "previewUrl": "data/artists/audio/Good Looks - Desert.mp3",
+        "source": "deezer",
+        "duration": 199
+      },
+      {
+        "trackName": "Self-destructor",
+        "previewUrl": "data/artists/audio/Good Looks - Self-destructor.mp3",
+        "source": "deezer",
+        "duration": 285
+      },
+      {
+        "trackName": "Vision Boards",
+        "previewUrl": "data/artists/audio/Good Looks - Vision Boards.mp3",
+        "source": "deezer",
+        "duration": 248
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mohammad Syfkhan": {
+    "bio": "Mohammad Syfkhan has been performing since his days as a nursing student in Syria in the 1980s. Resettled in Ireland after the war broke out, he began using music as a way to integrate into his new local community: and by 2023 he was opening for Lankum at Cork Opera House. His endlessly danceable music is full of joy and hope, incorporating Middle Eastern and North African elements centred around his beloved bouzouki.",
+    "image": "data/artists/images/Mohammad Syfkhan.jpeg",
+    "tracks": [
+      {
+        "trackName": "Rockaway",
+        "previewUrl": "data/artists/audio/Mohammad Syfkhan - Rockaway.mp3",
+        "source": "deezer",
+        "duration": 265
+      },
+      {
+        "trackName": "The Blood of Life (Recorded live in Copenhagen, Denmark)",
+        "previewUrl": "data/artists/audio/Mohammad Syfkhan - The Blood of Life (Recorded live in Copenhagen, Denmark).mp3",
+        "source": "deezer",
+        "duration": 653
+      },
+      {
+        "trackName": "The Piegon",
+        "previewUrl": "data/artists/audio/Mohammad Syfkhan - The Piegon.mp3",
+        "source": "deezer",
+        "duration": 635
+      },
+      {
+        "trackName": "She Watch Channel Zero?! (Public Enemy Cover - Recorded live at Cargo, London, UK)",
+        "previewUrl": "data/artists/audio/Mohammad Syfkhan - She Watch Channel Zero ! (Public Enemy Cover - Recorded live at Cargo, London, UK).mp3",
+        "source": "deezer",
+        "duration": 949
+      },
+      {
+        "trackName": "The Louder Roared the Sea (Recorded live at Cargo, London, UK)",
+        "previewUrl": "data/artists/audio/Mohammad Syfkhan - The Louder Roared the Sea (Recorded live at Cargo, London, UK).mp3",
+        "source": "deezer",
+        "duration": 802
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jennifer Castle": {
+    "bio": "You might know Jennifer Castle’s gorgeous “Blowing Kisses” from season three of The Bear, or you might just know the Canadian’s prestigious back catalogue that has long brought a country kick to her richly textured, deeply considered music. Her 2024 albumCamelotfeatures sweeping strings and forthright piano as she musically navigates middle age.",
+    "image": "data/artists/images/Jennifer Castle.jpg",
+    "tracks": [
+      {
+        "trackName": "Blowing Kisses",
+        "previewUrl": "data/artists/audio/Jennifer Castle - Blowing Kisses.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Trust",
+        "previewUrl": "data/artists/audio/Jennifer Castle - Trust.mp3",
+        "source": "deezer",
+        "duration": 163
+      },
+      {
+        "trackName": "Sailing Away",
+        "previewUrl": "data/artists/audio/Jennifer Castle - Sailing Away.mp3",
+        "source": "deezer",
+        "duration": 163
+      },
+      {
+        "trackName": "Camelot",
+        "previewUrl": "data/artists/audio/Jennifer Castle - Camelot.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Texas",
+        "previewUrl": "data/artists/audio/Jennifer Castle - Texas.mp3",
+        "source": "deezer",
+        "duration": 198
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Rob Auton & JFAbraham Present Words With Music": {
+    "bio": "End of the Road favourite Rob Auton joins forces with JFAbraham of Public Service Broadcasting to blend evocative spoken word with thrilling sound. After a memorable debut in the Big Top last year, they’re back to make you laugh, cry and reflect.",
+    "image": "data/artists/images/Rob Auton & JFAbraham Present Words With Music.jpg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "The New Eves": {
+    "bio": "Brighton fourpiece The New Eves are conjuring ancient spirits and flailing in ecstasy with their mash-up of folksong, yelping punk and mesmeric drone. Their label says “their rhythms are like galloping horses and, were they on a mountaintop, their voices would ring for miles,” which is fair enough. Eclectic, immersive and with a distinct Florence Welch vibe, you’ll be lining up to join their cult.",
+    "image": "data/artists/images/The New Eves.jpg",
+    "tracks": [
+      {
+        "trackName": "Cow Song",
+        "previewUrl": "data/artists/audio/The New Eves - Cow Song.mp3",
+        "source": "deezer",
+        "duration": 381
+      },
+      {
+        "trackName": "Astrolabe",
+        "previewUrl": "data/artists/audio/The New Eves - Astrolabe.mp3",
+        "source": "deezer",
+        "duration": 205
+      },
+      {
+        "trackName": "The New Eve",
+        "previewUrl": "data/artists/audio/The New Eves - The New Eve.mp3",
+        "source": "deezer",
+        "duration": 197
+      },
+      {
+        "trackName": "Highway Man",
+        "previewUrl": "data/artists/audio/The New Eves - Highway Man.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Mother",
+        "previewUrl": "data/artists/audio/The New Eves - Mother.mp3",
+        "source": "deezer",
+        "duration": 288
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sabine McCalla": {
+    "bio": "New Orleans singer Sabine McCalla’s therapeutic storytelling is rendered in crackling, aged tones. Her songs often speak of loneliness, based on poetry she wrote in lockdown, while her voice contains a hopeful warble, a warmth that calms the soul. Mixing New Orleans RnB and soul with gently strummed guitar, it’s a soothing mix.",
+    "image": "data/artists/images/Sabine McCalla.png",
+    "tracks": [
+      {
+        "trackName": "Roads We Wander",
+        "previewUrl": "data/artists/audio/Sabine McCalla - Roads We Wander.mp3",
+        "source": "deezer",
+        "duration": 105
+      },
+      {
+        "trackName": "I Went to the Levee",
+        "previewUrl": "data/artists/audio/Sabine McCalla - I Went to the Levee.mp3",
+        "source": "deezer",
+        "duration": 197
+      },
+      {
+        "trackName": "Anyhow",
+        "previewUrl": "data/artists/audio/Sabine McCalla - Anyhow.mp3",
+        "source": "deezer",
+        "duration": 129
+      },
+      {
+        "trackName": "Stole My Heart",
+        "previewUrl": "data/artists/audio/Sabine McCalla - Stole My Heart.mp3",
+        "source": "deezer",
+        "duration": 114
+      },
+      {
+        "trackName": "Save My Soul",
+        "previewUrl": "data/artists/audio/Sabine McCalla - Save My Soul.mp3",
+        "source": "deezer",
+        "duration": 143
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Horse Jumper Of Love": {
+    "bio": "Formed in Boston in 2013, Horse Jumper of Love’s lo-fi, shoegaze-adjacent songs have always carried some serious emotional and musical weight. Their 2024 albumDisaster Trickblurs dirgy guitars and thundery rhythms into a “narcotic ooze” – coupled with Dimitri Giannopoulos’s surreal, dream-like lyrics, it leaves you questioning your own reality.",
+    "image": "data/artists/images/Horse Jumper Of Love.png",
+    "tracks": [
+      {
+        "trackName": "Ugly Brunette",
+        "previewUrl": "data/artists/audio/Horse Jumper Of Love - Ugly Brunette.mp3",
+        "source": "deezer",
+        "duration": 176
+      },
+      {
+        "trackName": "Spaceman",
+        "previewUrl": "data/artists/audio/Horse Jumper Of Love - Spaceman.mp3",
+        "source": "deezer",
+        "duration": 219
+      },
+      {
+        "trackName": "Bagel Breath",
+        "previewUrl": "data/artists/audio/Horse Jumper Of Love - Bagel Breath.mp3",
+        "source": "deezer",
+        "duration": 182
+      },
+      {
+        "trackName": "DIRT",
+        "previewUrl": "data/artists/audio/Horse Jumper Of Love - DIRT.mp3",
+        "source": "deezer",
+        "duration": 261
+      },
+      {
+        "trackName": "Misery",
+        "previewUrl": "data/artists/audio/Horse Jumper Of Love - Misery.mp3",
+        "source": "deezer",
+        "duration": 228
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "La Sécurité": {
+    "bio": "The Montreal art-punk collective’s skittery music defies classification. Is it new wave? Krautrock? Riotgrrrl for a new generation? Is it all of these and also somehow none of them? All we know is that it’s jumpy, unexpected and riddled with powerfully fun beats, and we will not be standing still for one second of their set.",
+    "image": "data/artists/images/La Sécurité.jpg",
+    "tracks": [
+      {
+        "trackName": "Detour",
+        "previewUrl": "data/artists/audio/La Sécurité - Detour.mp3",
+        "source": "deezer",
+        "duration": 209
+      },
+      {
+        "trackName": "Dis-moi",
+        "previewUrl": "data/artists/audio/La Sécurité - Dis-moi.mp3",
+        "source": "deezer",
+        "duration": 136
+      },
+      {
+        "trackName": "Waiting for Kenny",
+        "previewUrl": "data/artists/audio/La Sécurité - Waiting for Kenny.mp3",
+        "source": "deezer",
+        "duration": 205
+      },
+      {
+        "trackName": "Ketchup",
+        "previewUrl": "data/artists/audio/La Sécurité - Ketchup.mp3",
+        "source": "deezer",
+        "duration": 164
+      },
+      {
+        "trackName": "Sleepy Rebellion",
+        "previewUrl": "data/artists/audio/La Sécurité - Sleepy Rebellion.mp3",
+        "source": "deezer",
+        "duration": 307
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ryan Davis & The Roadhouse Band": {
+    "bio": "Lolloping Americana and “cosmic-slacker jams” from the former frontman of State Champion. Ryan Davis’s solo work is winding, expansive and vivid – full of long songs given room and time to breathe. His 2024 albumDancing on the Edgeis concerned with the absurdity of life: “songs that meditate on life, death and all the mess that surrounds it.”",
+    "image": "data/artists/images/Ryan Davis & The Roadhouse Band.jpg",
+    "tracks": [
+      {
+        "trackName": "New Threats From the Soul",
+        "previewUrl": "data/artists/audio/Ryan Davis & The Roadhouse Band - New Threats From the Soul.mp3",
+        "source": "deezer",
+        "duration": 561
+      },
+      {
+        "trackName": "Monte Carlo/No Limits",
+        "previewUrl": "data/artists/audio/Ryan Davis & The Roadhouse Band - Monte Carlo No Limits.mp3",
+        "source": "deezer",
+        "duration": 355
+      },
+      {
+        "trackName": "Flashes of Orange",
+        "previewUrl": "data/artists/audio/Ryan Davis & The Roadhouse Band - Flashes of Orange.mp3",
+        "source": "deezer",
+        "duration": 596
+      },
+      {
+        "trackName": "Mutilation Springs",
+        "previewUrl": "data/artists/audio/Ryan Davis & The Roadhouse Band - Mutilation Springs.mp3",
+        "source": "deezer",
+        "duration": 709
+      },
+      {
+        "trackName": "The Simple Joy",
+        "previewUrl": "data/artists/audio/Ryan Davis & The Roadhouse Band - The Simple Joy.mp3",
+        "source": "deezer",
+        "duration": 449
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Anna Erhard": {
+    "bio": "Anna’s surreal vignettes of everyday life sit somewhere between EOTR faves Wet Leg and Courtney Barnett. The Swiss-born, Berlin-based artist used to busk with the folk band Serafyn before turning to gentle indie-pop her 2024 albumBotanical Gardenwhich “darts between snappy guitar songs and wonky electronics.”It’ll make you dance and make you think.",
+    "image": "data/artists/images/Anna Erhard.jpg",
+    "tracks": [
+      {
+        "trackName": "Botanical Garden",
+        "previewUrl": "data/artists/audio/Anna Erhard - Botanical Garden.mp3",
+        "source": "deezer",
+        "duration": 188
+      },
+      {
+        "trackName": "One Minute of Silence",
+        "previewUrl": "data/artists/audio/Anna Erhard - One Minute of Silence.mp3",
+        "source": "deezer",
+        "duration": 143
+      },
+      {
+        "trackName": "170",
+        "previewUrl": "data/artists/audio/Anna Erhard - 170.mp3",
+        "source": "deezer",
+        "duration": 189
+      },
+      {
+        "trackName": "Teeth on the King",
+        "previewUrl": "data/artists/audio/Anna Erhard - Teeth on the King.mp3",
+        "source": "deezer",
+        "duration": 182
+      },
+      {
+        "trackName": "B.M.G. Academy",
+        "previewUrl": "data/artists/audio/Anna Erhard - B.M.G. Academy.mp3",
+        "source": "deezer",
+        "duration": 292
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Taahliah (Live)": {
+    "bio": "Ballads that float in the ether and big pop choruses aren’t exactly what Taahliah was known for – her down-and-dirty 2022 Boiler Room set went viral, and her first album was full of slick, hyperpop-adjacent dance – but she embraced softness on 2024’sGramarye. Who knows where the Scottish DJ and producer’s live show will take us: we’re hyped to find out.",
+    "image": "data/artists/images/Taahliah (Live).jpeg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Floodlights": {
+    "bio": "Politically minded and sharp as five tacks, Australian five-piece Floodlights mix spoken word with theatrical sung lyrics over raw, driving guitars. Unflinchingly intense on record, they tend towards full-blown rocking out on stage – their energy and charisma colliding for their own Aussie brand of post-punk (though comparisons to Black Midi wouldn’t be totally out of line).",
+    "image": "data/artists/images/Floodlights.jpg",
+    "tracks": [
+      {
+        "trackName": "Cloud Away",
+        "previewUrl": "data/artists/audio/Floodlights - Cloud Away.mp3",
+        "source": "deezer",
+        "duration": 218
+      },
+      {
+        "trackName": "JOY",
+        "previewUrl": "data/artists/audio/Floodlights - JOY.mp3",
+        "source": "deezer",
+        "duration": 248
+      },
+      {
+        "trackName": "The Light Won't Shine Forever",
+        "previewUrl": "data/artists/audio/Floodlights - The Light Won't Shine Forever.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Can You Feel It",
+        "previewUrl": "data/artists/audio/Floodlights - Can You Feel It.mp3",
+        "source": "deezer",
+        "duration": 235
+      },
+      {
+        "trackName": "Thanks for Understanding",
+        "previewUrl": "data/artists/audio/Floodlights - Thanks for Understanding.mp3",
+        "source": "deezer",
+        "duration": 259
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Sylvie Kreusch": {
+    "bio": "Belgian artist Sylvie Kreusch, previously of Warhaus, makes experimental pop with a bloody and bruised heart at its core. Her brutal lyrics are dressed up in sparkling dancefloor beats and eye-catching, avant-garde visuals. With incredible stage presence and wit to offset the pain, a Sylvie Kreusch set is not to be missed.",
+    "image": "data/artists/images/Sylvie Kreusch.jpg",
+    "tracks": [
+      {
+        "trackName": "Walk Walk",
+        "previewUrl": "data/artists/audio/Sylvie Kreusch - Walk Walk.mp3",
+        "source": "deezer",
+        "duration": 292
+      },
+      {
+        "trackName": "Sweet Love (coconut)",
+        "previewUrl": "data/artists/audio/Sylvie Kreusch - Sweet Love (coconut).mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Daddy's Selling Wine In A Burning House",
+        "previewUrl": "data/artists/audio/Sylvie Kreusch - Daddy's Selling Wine In A Burning House.mp3",
+        "source": "deezer",
+        "duration": 264
+      },
+      {
+        "trackName": "Final Hour",
+        "previewUrl": "data/artists/audio/Sylvie Kreusch - Final Hour.mp3",
+        "source": "deezer",
+        "duration": 295
+      },
+      {
+        "trackName": "Popcorn (feat. Sylvie Kreusch)",
+        "previewUrl": "data/artists/audio/Sylvie Kreusch - Popcorn (feat. Sylvie Kreusch).mp3",
+        "source": "deezer",
+        "duration": 236
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Moonchild Sanelly": {
+    "bio": "South African musician Sanelisiwe Twisha – aka Moonchild Sanelly – is a global superstar in waiting. Having collaborated with Ezra Collective, Gorillaz, Beyoncé and EOTR 2025 headliner Self Esteem, her unique, addictive fusion of electro, afro-punk, hip-hop, jazz and alt-pop is on the verge of taking over. Often singing in Xhosa and with a hardcore sex-positive feminist slant, prepare to be obsessed.",
+    "image": "data/artists/images/Moonchild Sanelly.jpg",
+    "tracks": [
+      {
+        "trackName": "Demon",
+        "previewUrl": "data/artists/audio/Moonchild Sanelly - Demon.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "In Plain Sight",
+        "previewUrl": "data/artists/audio/Moonchild Sanelly - In Plain Sight.mp3",
+        "source": "deezer",
+        "duration": 258
+      },
+      {
+        "trackName": "Big Man",
+        "previewUrl": "data/artists/audio/Moonchild Sanelly - Big Man.mp3",
+        "source": "deezer",
+        "duration": 253
+      },
+      {
+        "trackName": "MY POWER",
+        "previewUrl": "data/artists/audio/Moonchild Sanelly - MY POWER.mp3",
+        "source": "deezer",
+        "duration": 259
+      },
+      {
+        "trackName": "Do My Dance",
+        "previewUrl": "data/artists/audio/Moonchild Sanelly - Do My Dance.mp3",
+        "source": "deezer",
+        "duration": 213
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ned Collette": {
+    "bio": "They invented the word ‘immersive’ for singers like Ned Collette – his intricate lyrics, rich, haunting vocals and heart-sick folk instrumentals couldn’t be more atmospheric. Minor keys and circular melodies leave an eerie feeling hanging in the air long after they fade away. It’s little wonder he often gets compared to the late great Leonard Cohen.",
+    "image": "data/artists/images/Ned Collette.jpg",
+    "tracks": [
+      {
+        "trackName": "Our Other History",
+        "previewUrl": "data/artists/audio/Ned Collette - Our Other History.mp3",
+        "source": "deezer",
+        "duration": 481
+      },
+      {
+        "trackName": "Bridges of Sunlight",
+        "previewUrl": "data/artists/audio/Ned Collette - Bridges of Sunlight.mp3",
+        "source": "deezer",
+        "duration": 332
+      },
+      {
+        "trackName": "Little Hans",
+        "previewUrl": "data/artists/audio/Ned Collette - Little Hans.mp3",
+        "source": "deezer",
+        "duration": 274
+      },
+      {
+        "trackName": "Shot Through",
+        "previewUrl": "data/artists/audio/Ned Collette - Shot Through.mp3",
+        "source": "deezer",
+        "duration": 353
+      },
+      {
+        "trackName": "Athens",
+        "previewUrl": "data/artists/audio/Ned Collette - Athens.mp3",
+        "source": "deezer",
+        "duration": 178
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Aili": {
+    "bio": "Belgian-Japanese duo Aili’s brand of electro-pop is party music that springs from nowhere, emerging in spontaneous recording sessions and retaining that sense of lightness and play. Sung mostly in Japanese, their ecstatic live shows are a testament to the power of a solid beat, a shimmering synth and a bucketload of stage presence.",
+    "image": "data/artists/images/Aili.jpg",
+    "tracks": [
+      {
+        "trackName": "Dansu",
+        "previewUrl": "data/artists/audio/Aili - Dansu.mp3",
+        "source": "deezer",
+        "duration": 217
+      },
+      {
+        "trackName": "Fashion",
+        "previewUrl": "data/artists/audio/Aili - Fashion.mp3",
+        "source": "deezer",
+        "duration": 211
+      },
+      {
+        "trackName": "Damewadame",
+        "previewUrl": "data/artists/audio/Aili - Damewadame.mp3",
+        "source": "deezer",
+        "duration": 295
+      },
+      {
+        "trackName": "Takoyaki",
+        "previewUrl": "data/artists/audio/Aili - Takoyaki.mp3",
+        "source": "deezer",
+        "duration": 203
+      },
+      {
+        "trackName": "Yubikiri",
+        "previewUrl": "data/artists/audio/Aili - Yubikiri.mp3",
+        "source": "deezer",
+        "duration": 222
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Fabiana Palladino": {
+    "bio": "The wait for her debut album was long but worth it – Fabiana Palladino’s slinky, shimmering self-titled record arrived last year to a slew of rave reviews. The British pop artists first came up during the MySpace heyday before releasing a slew of singles on Jai Paul’s Paul Institute. On her first full-length, the Janet Jackson vibe is undeniable, mixing slippery, sensual soul with 80s and 90s pop and RnB.",
+    "image": "data/artists/images/Fabiana Palladino.jpg",
+    "tracks": [
+      {
+        "trackName": "I Care",
+        "previewUrl": "data/artists/audio/Fabiana Palladino - I Care.mp3",
+        "source": "deezer",
+        "duration": 258
+      },
+      {
+        "trackName": "Give Me A Sign",
+        "previewUrl": "data/artists/audio/Fabiana Palladino - Give Me A Sign.mp3",
+        "source": "deezer",
+        "duration": 198
+      },
+      {
+        "trackName": "Stay With Me Through The Night",
+        "previewUrl": "data/artists/audio/Fabiana Palladino - Stay With Me Through The Night.mp3",
+        "source": "deezer",
+        "duration": 216
+      },
+      {
+        "trackName": "I Can't Dream Anymore",
+        "previewUrl": "data/artists/audio/Fabiana Palladino - I Can't Dream Anymore.mp3",
+        "source": "deezer",
+        "duration": 192
+      },
+      {
+        "trackName": "Closer",
+        "previewUrl": "data/artists/audio/Fabiana Palladino - Closer.mp3",
+        "source": "deezer",
+        "duration": 215
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Anika": {
+    "bio": "We don’t have many former political journalists on the line-up, but Anika has never been one to blend in. After meeting Geoff Barrow (Portishead) and working with him on Beak>, Anika turned to her own mix of post-punk, fusing hypnotic poetry with gauzy, genre-melding tracks that undulate like a dream.",
+    "image": "data/artists/images/Anika.webp",
+    "tracks": [
+      {
+        "trackName": "I Go to Sleep",
+        "previewUrl": "data/artists/audio/Anika - I Go to Sleep.mp3",
+        "source": "deezer",
+        "duration": 202
+      },
+      {
+        "trackName": "Hearsay",
+        "previewUrl": "data/artists/audio/Anika - Hearsay.mp3",
+        "source": "deezer",
+        "duration": 259
+      },
+      {
+        "trackName": "In the City",
+        "previewUrl": "data/artists/audio/Anika - In the City.mp3",
+        "source": "deezer",
+        "duration": 151
+      },
+      {
+        "trackName": "Sand Witches",
+        "previewUrl": "data/artists/audio/Anika - Sand Witches.mp3",
+        "source": "deezer",
+        "duration": 274
+      },
+      {
+        "trackName": "Oxygen",
+        "previewUrl": "data/artists/audio/Anika - Oxygen.mp3",
+        "source": "deezer",
+        "duration": 199
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Warhaus": {
+    "bio": "It’s not hard to see why people compare Warhaus to Leonard Cohen – deep, rich vocals, lyrics that sound like something a beret-wearing beatnik might come out with – and it’s not hard to see why Serge Gainsborough comes up too – effortlessly chic, Francophonic detachment, oil-in-water atmospherics. But Maarten Devoldere’s solo project is very much its own thing: mercurial, seductive, and melodic alt-pop for late nights and smoky bars.",
+    "image": "data/artists/images/Warhaus.jpg",
+    "tracks": [
+      {
+        "trackName": "No Surprise",
+        "previewUrl": "data/artists/audio/Warhaus - No Surprise.mp3",
+        "source": "deezer",
+        "duration": 224
+      },
+      {
+        "trackName": "When I Am With You",
+        "previewUrl": "data/artists/audio/Warhaus - When I Am With You.mp3",
+        "source": "deezer",
+        "duration": 337
+      },
+      {
+        "trackName": "Love's a Stranger",
+        "previewUrl": "data/artists/audio/Warhaus - Love's a Stranger.mp3",
+        "source": "deezer",
+        "duration": 207
+      },
+      {
+        "trackName": "Desire",
+        "previewUrl": "data/artists/audio/Warhaus - Desire.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Open Window",
+        "previewUrl": "data/artists/audio/Warhaus - Open Window.mp3",
+        "source": "deezer",
+        "duration": 336
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Kassie Krut": {
+    "bio": "Who could have foreseen meticulous mathrockers Palm morphing into Kassie Krut, purveyors of super scrappy, super fun dance bangers? Their self-titled EP is rammed full of tracks that blow in like a gust of ecstatic noise, synthy art-pop that feels thrillingly alive. It’ll make you want to smash things with hammers and furiously make out with whoever’s closest.",
+    "image": "data/artists/images/Kassie Krut.jpeg",
+    "tracks": [
+      {
+        "trackName": "Reckless",
+        "previewUrl": "data/artists/audio/Kassie Krut - Reckless.mp3",
+        "source": "deezer",
+        "duration": 229
+      },
+      {
+        "trackName": "Kinda Like That",
+        "previewUrl": "data/artists/audio/Kassie Krut - Kinda Like That.mp3",
+        "source": "deezer",
+        "duration": 245
+      },
+      {
+        "trackName": "United",
+        "previewUrl": "data/artists/audio/Kassie Krut - United.mp3",
+        "source": "deezer",
+        "duration": 137
+      },
+      {
+        "trackName": "Espresso",
+        "previewUrl": "data/artists/audio/Kassie Krut - Espresso.mp3",
+        "source": "deezer",
+        "duration": 83
+      },
+      {
+        "trackName": "Racing Man",
+        "previewUrl": "data/artists/audio/Kassie Krut - Racing Man.mp3",
+        "source": "deezer",
+        "duration": 230
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Trace Mountains": {
+    "bio": "Dave Benton was previously the singer of lo-fi faves LVL UP before he switched it all up and went solo. Now, performing as Trace Mountains, his indie-rock still has a lo-fi dreaminess to it, we’re talking streams of consciousness sung over gentle guitar and restless beats.",
+    "image": "data/artists/images/Trace Mountains.jpg",
+    "tracks": [
+      {
+        "trackName": "In A Dream",
+        "previewUrl": "data/artists/audio/Trace Mountains - In A Dream.mp3",
+        "source": "deezer",
+        "duration": 443
+      },
+      {
+        "trackName": "ON MY KNEES",
+        "previewUrl": "data/artists/audio/Trace Mountains - ON MY KNEES.mp3",
+        "source": "deezer",
+        "duration": 212
+      },
+      {
+        "trackName": "Crawling Back To You",
+        "previewUrl": "data/artists/audio/Trace Mountains - Crawling Back To You.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Turn Twice",
+        "previewUrl": "data/artists/audio/Trace Mountains - Turn Twice.mp3",
+        "source": "deezer",
+        "duration": 254
+      },
+      {
+        "trackName": "Cary's Dreams",
+        "previewUrl": "data/artists/audio/Trace Mountains - Cary's Dreams.mp3",
+        "source": "deezer",
+        "duration": 216
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Tucker Zimmerman": {
+    "bio": "The 83-year-old Tucker Zimmerman released his first album in 1968: and he’s still moving us deeply. His 2024 albumDance of Loveis a gorgeously intimate meditation on life and love, with Big Thief acting as his backing band. His voice has a warmth that will make you want to sit and listen forever to his soft dispatches from a life well lived.",
+    "image": "data/artists/images/Tucker Zimmerman.png",
+    "tracks": [
+      {
+        "trackName": "Beyond Belief",
+        "previewUrl": "data/artists/audio/Tucker Zimmerman - Beyond Belief.mp3",
+        "source": "deezer",
+        "duration": 196
+      },
+      {
+        "trackName": "Burial At Sea",
+        "previewUrl": "data/artists/audio/Tucker Zimmerman - Burial At Sea.mp3",
+        "source": "deezer",
+        "duration": 242
+      },
+      {
+        "trackName": "The Idiot's Maze",
+        "previewUrl": "data/artists/audio/Tucker Zimmerman - The Idiot's Maze.mp3",
+        "source": "deezer",
+        "duration": 363
+      },
+      {
+        "trackName": "River Barge",
+        "previewUrl": "data/artists/audio/Tucker Zimmerman - River Barge.mp3",
+        "source": "deezer",
+        "duration": 301
+      },
+      {
+        "trackName": "The Ram-a-lama-ding-dong Song",
+        "previewUrl": "data/artists/audio/Tucker Zimmerman - The Ram-a-lama-ding-dong Song.mp3",
+        "source": "deezer",
+        "duration": 110
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Aunty Rayzor": {
+    "bio": "Aunty Rayzor is the multifarious Nigerian rapper whose debut album, 2023’sViral Wreckage,is bursting with blistering beats and her fast, fluid flow. Muscular and charismatic, it mixes hardcore party tracks with elegant experiments with “nods to vintage Afrobeat, Alté and surprising left-field songwriting”. With unrelenting energy and charisma to spare, she’s one to watch.",
+    "image": "data/artists/images/Aunty Rayzor.avif",
+    "tracks": [
+      {
+        "trackName": "Nina",
+        "previewUrl": "data/artists/audio/Aunty Rayzor - Nina.mp3",
+        "source": "deezer",
+        "duration": 128
+      },
+      {
+        "trackName": "Murder",
+        "previewUrl": "data/artists/audio/Aunty Rayzor - Murder.mp3",
+        "source": "deezer",
+        "duration": 137
+      },
+      {
+        "trackName": "Best (feat. Aunty Rayzor)",
+        "previewUrl": "data/artists/audio/Aunty Rayzor - Best (feat. Aunty Rayzor).mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "Stuttrap",
+        "previewUrl": "data/artists/audio/Aunty Rayzor - Stuttrap.mp3",
+        "source": "deezer",
+        "duration": 108
+      },
+      {
+        "trackName": "Chairman",
+        "previewUrl": "data/artists/audio/Aunty Rayzor - Chairman.mp3",
+        "source": "deezer",
+        "duration": 170
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Rosali": {
+    "bio": "Rosali Middleman emerged from North Carolina and into the Philadelphia scene of the mid-10s as a singer-songwriter with an innate knack for Americana. Also the leader of the Long Hots, her songs as Rosali unfurl like budding leaves, gently carrying you through the pains of living. Her voice anchors each deftly constructed reverie: “Performed wild, but always centred around the incredible lyrical calm that is Rosali’s voice.”",
+    "image": "data/artists/images/Rosali.jpeg",
+    "tracks": [
+      {
+        "trackName": "On Tonight",
+        "previewUrl": "data/artists/audio/Rosali - On Tonight.mp3",
+        "source": "deezer",
+        "duration": 258
+      },
+      {
+        "trackName": "Hey Heron",
+        "previewUrl": "data/artists/audio/Rosali - Hey Heron.mp3",
+        "source": "deezer",
+        "duration": 322
+      },
+      {
+        "trackName": "Rewind",
+        "previewUrl": "data/artists/audio/Rosali - Rewind.mp3",
+        "source": "deezer",
+        "duration": 289
+      },
+      {
+        "trackName": "Change Is in the Form",
+        "previewUrl": "data/artists/audio/Rosali - Change Is in the Form.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Hangin",
+        "previewUrl": "data/artists/audio/Rosali - Hangin.mp3",
+        "source": "deezer",
+        "duration": 208
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Bombino": {
+    "bio": "Singing in Tamasheq, Tuareg singer-songwriter Bombino has a knack for funky country blues that incorporate sounds from across the Sahel region and address the geopolitical strife of the Tuareg people. Sounds heavy but in reality, there’s a lightfootedness to his music, a slender elegance. He’s a masterful guitarist and the first-ever artist from Niger to be nominated for a Grammy.",
+    "image": "data/artists/images/Bombino.jpg",
+    "tracks": [
+      {
+        "trackName": "Tamiditine",
+        "previewUrl": "data/artists/audio/Bombino - Tamiditine.mp3",
+        "source": "deezer",
+        "duration": 279
+      },
+      {
+        "trackName": "Tazidert",
+        "previewUrl": "data/artists/audio/Bombino - Tazidert.mp3",
+        "source": "deezer",
+        "duration": 296
+      },
+      {
+        "trackName": "Azamane Tiliade",
+        "previewUrl": "data/artists/audio/Bombino - Azamane Tiliade.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Tenere (The Desert, My Home)",
+        "previewUrl": "data/artists/audio/Bombino - Tenere (The Desert, My Home).mp3",
+        "source": "deezer",
+        "duration": 212
+      },
+      {
+        "trackName": "Iwaranagh (We Must)",
+        "previewUrl": "data/artists/audio/Bombino - Iwaranagh (We Must).mp3",
+        "source": "deezer",
+        "duration": 299
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Lily Seabird": {
+    "bio": "Lily Seabird’s delicate folk rock has only grown in confidence on her latest releases – the arrangements get sparser as her songwriting grows more assured. Slide guitar and harmonica add warmth to the title song of her 2025 albumTrash Mountain, with potent lyrics about finding your way home striking a resonant chord.",
+    "image": "data/artists/images/Lily Seabird.jpg",
+    "tracks": [
+      {
+        "trackName": "Grace",
+        "previewUrl": "data/artists/audio/Lily Seabird - Grace.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Sweepstake",
+        "previewUrl": "data/artists/audio/Lily Seabird - Sweepstake.mp3",
+        "source": "deezer",
+        "duration": 190
+      },
+      {
+        "trackName": "Trash Mountain (1am)",
+        "previewUrl": "data/artists/audio/Lily Seabird - Trash Mountain (1am).mp3",
+        "source": "deezer",
+        "duration": 327
+      },
+      {
+        "trackName": "It was like you were coming to wake us back up",
+        "previewUrl": "data/artists/audio/Lily Seabird - It was like you were coming to wake us back up.mp3",
+        "source": "deezer",
+        "duration": 162
+      },
+      {
+        "trackName": "Arrow",
+        "previewUrl": "data/artists/audio/Lily Seabird - Arrow.mp3",
+        "source": "deezer",
+        "duration": 327
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Slow Fiction": {
+    "bio": "The spirit of indie sleaze is alive and well when Slow Fiction takes to the stage. Inspired by the Yeah Yeah Yeahs and The Walkmen, the New York band specialises in sepia-toned vignettes rendered in soft-focus reverb and guitars that trudge like they’re reluctant to leave the perfect date. As the band says,“If you love cold beer and long walks to the subway at night, you might like us.”",
+    "image": "data/artists/images/Slow Fiction.jpg",
+    "tracks": [
+      {
+        "trackName": "Apollo",
+        "previewUrl": "data/artists/audio/Slow Fiction - Apollo.mp3",
+        "source": "deezer",
+        "duration": 199
+      },
+      {
+        "trackName": "Brother",
+        "previewUrl": "data/artists/audio/Slow Fiction - Brother.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "End Of The Night",
+        "previewUrl": "data/artists/audio/Slow Fiction - End Of The Night.mp3",
+        "source": "deezer",
+        "duration": 250
+      },
+      {
+        "trackName": "When",
+        "previewUrl": "data/artists/audio/Slow Fiction - When.mp3",
+        "source": "deezer",
+        "duration": 189
+      },
+      {
+        "trackName": "Madman",
+        "previewUrl": "data/artists/audio/Slow Fiction - Madman.mp3",
+        "source": "deezer",
+        "duration": 234
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Youth Lagoon": {
+    "bio": "Trevor Powers, aka Youth Lagoon, turns home movies into haunting, heartfelt soundscapes. Blending memory, myth, and musical alchemy,Rarely Do I Dreamcaptures boyhood ghosts, distorted Americana, and raw transformation. It’s a dreamy, daring return, intimate yet expansive, where personal history collides with poetic fiction in cinematic, sonic form.",
+    "image": "data/artists/images/Youth Lagoon.jpg",
+    "tracks": [
+      {
+        "trackName": "17",
+        "previewUrl": "data/artists/audio/Youth Lagoon - 17.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "Lucy Takes a Picture",
+        "previewUrl": "data/artists/audio/Youth Lagoon - Lucy Takes a Picture.mp3",
+        "source": "deezer",
+        "duration": 258
+      },
+      {
+        "trackName": "Gumshoe (Dracula From Arkansas)",
+        "previewUrl": "data/artists/audio/Youth Lagoon - Gumshoe (Dracula From Arkansas).mp3",
+        "source": "deezer",
+        "duration": 246
+      },
+      {
+        "trackName": "Cannons",
+        "previewUrl": "data/artists/audio/Youth Lagoon - Cannons.mp3",
+        "source": "deezer",
+        "duration": 224
+      },
+      {
+        "trackName": "Posters",
+        "previewUrl": "data/artists/audio/Youth Lagoon - Posters.mp3",
+        "source": "deezer",
+        "duration": 231
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "For Those I Love": {
+    "bio": "David Balfe’s (of Burnt Out) solo project fuses skittering beats, ambient textures and spoken word steeped in heartbreak, friendship and memory. Born from punk roots,For Those I Loveis both a eulogy and a love letter—to Dublin, to lost friends, to masculinity unspoken. Emotional, cathartic, and impossible to forget.",
+    "image": "data/artists/images/For Those I Love.jpg",
+    "tracks": [
+      {
+        "trackName": "I Have a Love (Overmono Remix)",
+        "previewUrl": "data/artists/audio/For Those I Love - I Have a Love (Overmono Remix).mp3",
+        "source": "deezer",
+        "duration": 366
+      },
+      {
+        "trackName": "I Have A Love (DJ Mix)",
+        "previewUrl": "data/artists/audio/For Those I Love - I Have A Love (DJ Mix).mp3",
+        "source": "deezer",
+        "duration": 351
+      },
+      {
+        "trackName": "No Scheme",
+        "previewUrl": "data/artists/audio/For Those I Love - No Scheme.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Top Scheme",
+        "previewUrl": "data/artists/audio/For Those I Love - Top Scheme.mp3",
+        "source": "deezer",
+        "duration": 171
+      },
+      {
+        "trackName": "You Stayed / To Live",
+        "previewUrl": "data/artists/audio/For Those I Love - You Stayed To Live.mp3",
+        "source": "deezer",
+        "duration": 327
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Smote": {
+    "bio": "If you like music that delves deep into your psyche and makes itself at home, unfurling tendrils through your grey matter as it repeats in spirals, discomfiting as though it’s being beamed in from another dimension, then you’ll probably like Smote, the musical project of Daniel Foggin. “Almost hallucinatory in its psychedelic repetition,” it’s best heard as loud as possible.",
+    "image": "data/artists/images/Smote.jpg",
+    "tracks": [
+      {
+        "trackName": "Sitting Stone, Pt. 1",
+        "previewUrl": "data/artists/audio/Smote - Sitting Stone, Pt. 1.mp3",
+        "source": "deezer",
+        "duration": 534
+      },
+      {
+        "trackName": "Song",
+        "previewUrl": "data/artists/audio/Smote - Song.mp3",
+        "source": "deezer",
+        "duration": 274
+      },
+      {
+        "trackName": "Reflection",
+        "previewUrl": "data/artists/audio/Smote - Reflection.mp3",
+        "source": "deezer",
+        "duration": 286
+      },
+      {
+        "trackName": "Hlaf",
+        "previewUrl": "data/artists/audio/Smote - Hlaf.mp3",
+        "source": "deezer",
+        "duration": 407
+      },
+      {
+        "trackName": "Pls Let Me Go",
+        "previewUrl": "data/artists/audio/Smote - Pls Let Me Go.mp3",
+        "source": "deezer",
+        "duration": 272
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Astrid Sonne": {
+    "bio": "Astrid Sonne’s otherworldly compositions mix classical music with electronic flurries and the odd huge beat. Her main instrument is the viola, though she’ll add anything into the mix: airy flutes, brass, detuned piano and sparse vocals colour last year’sGreat Doubt. For that album she found inspiration everywhere – one of the tracks is a paraphrased version of Mariah Carey’s “My All”!",
+    "image": "data/artists/images/Astrid Sonne.avif",
+    "tracks": [
+      {
+        "trackName": "Staying here",
+        "previewUrl": "data/artists/audio/Astrid Sonne - Staying here.mp3",
+        "source": "deezer",
+        "duration": 147
+      },
+      {
+        "trackName": "Do you wanna",
+        "previewUrl": "data/artists/audio/Astrid Sonne - Do you wanna.mp3",
+        "source": "deezer",
+        "duration": 201
+      },
+      {
+        "trackName": "Give my all",
+        "previewUrl": "data/artists/audio/Astrid Sonne - Give my all.mp3",
+        "source": "deezer",
+        "duration": 240
+      },
+      {
+        "trackName": "Say you love me",
+        "previewUrl": "data/artists/audio/Astrid Sonne - Say you love me.mp3",
+        "source": "deezer",
+        "duration": 247
+      },
+      {
+        "trackName": "Almost",
+        "previewUrl": "data/artists/audio/Astrid Sonne - Almost.mp3",
+        "source": "deezer",
+        "duration": 172
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Long Fling": {
+    "bio": "A brand new project from Pip Blom and Personal Trainer’s Willem Smit, Long Fling specialise in rattly, unconventional tunes: just guitars noodling and drums rapping as they sing about socks, shoes and staying home. Effortless offbeat cool and a skewed take on indie, Long Fling are a delightful new musical curiosity.",
+    "image": "data/artists/images/Long Fling.jpg",
+    "tracks": [
+      {
+        "trackName": "Flung",
+        "previewUrl": "data/artists/audio/Long Fling - Flung.mp3",
+        "source": "deezer",
+        "duration": 235
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "bdrmm": {
+    "bio": "Beloved British shoegaze fourpiece bdrmm are well and truly out of the bedroom now. Their third album is out this year, building on 2023’sI Don’t Knowwhich drew influence from all over the place – trip-hop, jazz, electronica – while maintaining that sleek, gloomy synth goodness that sounds like smudged black eyeliner and nights that go so late they’re tomorrow morning.",
+    "image": "data/artists/images/bdrmm.jpg",
+    "tracks": [
+      {
+        "trackName": "Happy",
+        "previewUrl": "data/artists/audio/bdrmm - Happy.mp3",
+        "source": "deezer",
+        "duration": 226
+      },
+      {
+        "trackName": "Be Careful",
+        "previewUrl": "data/artists/audio/bdrmm - Be Careful.mp3",
+        "source": "deezer",
+        "duration": 270
+      },
+      {
+        "trackName": "Alps",
+        "previewUrl": "data/artists/audio/bdrmm - Alps.mp3",
+        "source": "deezer",
+        "duration": 330
+      },
+      {
+        "trackName": "It's Just A Bit Of Blood",
+        "previewUrl": "data/artists/audio/bdrmm - It's Just A Bit Of Blood.mp3",
+        "source": "deezer",
+        "duration": 286
+      },
+      {
+        "trackName": "Momo",
+        "previewUrl": "data/artists/audio/bdrmm - Momo.mp3",
+        "source": "deezer",
+        "duration": 215
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "C Turtle": {
+    "bio": "It might take you a second to get the band name – C Turtle… Sea Turtle… – but it won’t take you long to get into the fuzzy lo-fi that they’re peddling. The band began as the solo project of Cole Flynn Quirke and their debut albumExpensive Thrillscame out last year in a rush of Pavement-esque guitar scuzz – a very now take on classic 90s alt-rock with all the hooks to keep you, well, hooked.",
+    "image": "data/artists/images/C Turtle.jpeg",
+    "tracks": [
+      {
+        "trackName": "2001",
+        "previewUrl": "data/artists/audio/C Turtle - 2001.mp3",
+        "source": "deezer",
+        "duration": 127
+      },
+      {
+        "trackName": "Melvin Said This",
+        "previewUrl": "data/artists/audio/C Turtle - Melvin Said This.mp3",
+        "source": "deezer",
+        "duration": 169
+      },
+      {
+        "trackName": "When You're Old And Lonely",
+        "previewUrl": "data/artists/audio/C Turtle - When You're Old And Lonely.mp3",
+        "source": "deezer",
+        "duration": 185
+      },
+      {
+        "trackName": "Have You Ever Heard A Turtle Sing?",
+        "previewUrl": "data/artists/audio/C Turtle - Have You Ever Heard A Turtle Sing.mp3",
+        "source": "deezer",
+        "duration": 234
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Jake Xerxes Fussell": {
+    "bio": "If you like your folk music with a Southern flavour and a gorgeous, matter-of-fact baritone, then Jake Xerxes Fussell is the man for you. His focus on traditional southern folk songs mixed with an intense curiosity about the vastness of America result in sublimely melancholic songs – Uncut labelled his 2024 albumWhen I’m Called“a gorgeous, deeply felt record.”",
+    "image": "data/artists/images/Jake Xerxes Fussell.jpg",
+    "tracks": [
+      {
+        "trackName": "Jump For Joy",
+        "previewUrl": "data/artists/audio/Jake Xerxes Fussell - Jump For Joy.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Love Farewell",
+        "previewUrl": "data/artists/audio/Jake Xerxes Fussell - Love Farewell.mp3",
+        "source": "deezer",
+        "duration": 238
+      },
+      {
+        "trackName": "Gone to Hilo",
+        "previewUrl": "data/artists/audio/Jake Xerxes Fussell - Gone to Hilo.mp3",
+        "source": "deezer",
+        "duration": 227
+      },
+      {
+        "trackName": "Cuckoo!",
+        "previewUrl": "data/artists/audio/Jake Xerxes Fussell - Cuckoo!.mp3",
+        "source": "deezer",
+        "duration": 168
+      },
+      {
+        "trackName": "One Morning in May",
+        "previewUrl": "data/artists/audio/Jake Xerxes Fussell - One Morning in May.mp3",
+        "source": "deezer",
+        "duration": 194
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "TVOD": {
+    "bio": "Brooklyn-based post-punk band Television Overdose (TVOD) are known for their rowdy live shows and raw, expressive brand of fuzzed-out rock. Lyrics vividly reveal stories about dead goldfish and World War Two, among other things, somewhat tongue-in-cheek but always full of fire. “Irrepressible persistent energy and surprisingly sticky melodies” – we’ll take it!",
+    "image": "data/artists/images/TVOD.jpg",
+    "tracks": [
+      {
+        "trackName": "Car Wreck",
+        "previewUrl": "data/artists/audio/TVOD - Car Wreck.mp3",
+        "source": "deezer",
+        "duration": 268
+      },
+      {
+        "trackName": "Uniform",
+        "previewUrl": "data/artists/audio/TVOD - Uniform.mp3",
+        "source": "deezer",
+        "duration": 135
+      },
+      {
+        "trackName": "Wells Fargo Bank Account",
+        "previewUrl": "data/artists/audio/TVOD - Wells Fargo Bank Account.mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "Pool House",
+        "previewUrl": "data/artists/audio/TVOD - Pool House.mp3",
+        "source": "deezer",
+        "duration": 150
+      },
+      {
+        "trackName": "Empty Boy",
+        "previewUrl": "data/artists/audio/TVOD - Empty Boy.mp3",
+        "source": "deezer",
+        "duration": 200
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Blawan (Live)": {
+    "bio": "Industrial techno revivalist Blawan is a DJ and producer from Yorkshire, roundly agreed to be one of the most forward-thinking acts in electronic music. We’re lucky enough to have him playing live at EOTR this year. His live sets are mind-blowing full-body experiences, and with last year’sBouQEP being one of his most adventurous yet, we’re in for something special.",
+    "image": "data/artists/images/Blawan (Live).jpg",
+    "tracks": [
+      {
+        "trackName": "Like A Prayer (feat. Charla K)",
+        "previewUrl": "data/artists/audio/Blawan (Live) - Like A Prayer (feat. Charla K).mp3",
+        "source": "deezer",
+        "duration": 164
+      },
+      {
+        "trackName": "Like A Prayer (feat. Charla K) (Extended Mix)",
+        "previewUrl": "data/artists/audio/Blawan (Live) - Like A Prayer (feat. Charla K) (Extended Mix).mp3",
+        "source": "deezer",
+        "duration": 188
+      },
+      {
+        "trackName": "Slowly Going Crazy (feat. EKE)",
+        "previewUrl": "data/artists/audio/Blawan (Live) - Slowly Going Crazy (feat. EKE).mp3",
+        "source": "deezer",
+        "duration": 147
+      },
+      {
+        "trackName": "Sexy Chick",
+        "previewUrl": "data/artists/audio/Blawan (Live) - Sexy Chick.mp3",
+        "source": "deezer",
+        "duration": 152
+      },
+      {
+        "trackName": "Mucho Mambo (Sway)",
+        "previewUrl": "data/artists/audio/Blawan (Live) - Mucho Mambo (Sway).mp3",
+        "source": "deezer",
+        "duration": 132
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Silver Gore": {
+    "bio": "They haven’t released much music as Silver Gore yet but Ava Gore and her longtime collaborator Ethan P. Flynn caught some serious attention with their first single, “25 Meters” in 2023. A swirling blend of ambient, pop and electronica that’s giving Jockstrap-on-a-comedown – we can’t wait to hear more.",
+    "image": "data/artists/images/Silver Gore.jpg",
+    "tracks": [
+      {
+        "trackName": "All The Good Men",
+        "previewUrl": "data/artists/audio/Silver Gore - All The Good Men.mp3",
+        "source": "deezer",
+        "duration": 117
+      },
+      {
+        "trackName": "Dogs In Heaven",
+        "previewUrl": "data/artists/audio/Silver Gore - Dogs In Heaven.mp3",
+        "source": "deezer",
+        "duration": 128
+      },
+      {
+        "trackName": "Forever",
+        "previewUrl": "data/artists/audio/Silver Gore - Forever.mp3",
+        "source": "deezer",
+        "duration": 197
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Cubzoa": {
+    "bio": "Jack Wolter makes gorgeous, sun-bleached music with vocals that feel like warm breath in your ear. The Brighton-based musician and producer also plays guitar for festival fave CMAT, but Cubzoa is worlds away from her maximalist party vibe. Intimate, delicate tunes over a vast sonic landscape, coloured here and there by spoken word.",
+    "image": "data/artists/images/Cubzoa.jpg",
+    "tracks": [
+      {
+        "trackName": "Other Ways",
+        "previewUrl": "data/artists/audio/Cubzoa - Other Ways.mp3",
+        "source": "deezer",
+        "duration": 315
+      },
+      {
+        "trackName": "I Dreamed A Beach",
+        "previewUrl": "data/artists/audio/Cubzoa - I Dreamed A Beach.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "Choke",
+        "previewUrl": "data/artists/audio/Cubzoa - Choke.mp3",
+        "source": "deezer",
+        "duration": 190
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Florist": {
+    "bio": "Five albums in, Florist are questioning everything. Life’s big questions don’t come with easy answers, but their reassuring indie-folk is at least a soothing way to consider them. Enchanting, circular guitar and Emily Sprague’s slight rasp sound like touching grass even as the songs descend into gentle, existential chaos.",
+    "image": "data/artists/images/Florist.jpg",
+    "tracks": [
+      {
+        "trackName": "This Was A Gift",
+        "previewUrl": "data/artists/audio/Florist - This Was A Gift.mp3",
+        "source": "deezer",
+        "duration": 203
+      },
+      {
+        "trackName": "Jellyfish",
+        "previewUrl": "data/artists/audio/Florist - Jellyfish.mp3",
+        "source": "deezer",
+        "duration": 176
+      },
+      {
+        "trackName": "Started To Glow",
+        "previewUrl": "data/artists/audio/Florist - Started To Glow.mp3",
+        "source": "deezer",
+        "duration": 217
+      },
+      {
+        "trackName": "Levitate",
+        "previewUrl": "data/artists/audio/Florist - Levitate.mp3",
+        "source": "deezer",
+        "duration": 170
+      },
+      {
+        "trackName": "Eyes in the Sun",
+        "previewUrl": "data/artists/audio/Florist - Eyes in the Sun.mp3",
+        "source": "deezer",
+        "duration": 158
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Adult DVD": {
+    "bio": "Founded in lockdown, the raucous Leeds six-piece bottled all the latent energy of the Covid era and released it into the grooviest, hookiest, grubbiest, rockiest synth-pop you’ve ever heard. That their best-known song is called “Bill Murray” is perfect for a band whose humour is as integral as the beat, the riffs and the melody. Top tip – don’t Google them without adding “band” to the end!",
+    "image": "data/artists/images/Adult DVD.jpg",
+    "tracks": [
+      {
+        "trackName": "Do Something",
+        "previewUrl": "data/artists/audio/Adult DVD - Do Something.mp3",
+        "source": "deezer",
+        "duration": 248
+      },
+      {
+        "trackName": "Hot Set",
+        "previewUrl": "data/artists/audio/Adult DVD - Hot Set.mp3",
+        "source": "deezer",
+        "duration": 271
+      },
+      {
+        "trackName": "Because I Like It",
+        "previewUrl": "data/artists/audio/Adult DVD - Because I Like It.mp3",
+        "source": "deezer",
+        "duration": 182
+      },
+      {
+        "trackName": "Doomsday Prepper",
+        "previewUrl": "data/artists/audio/Adult DVD - Doomsday Prepper.mp3",
+        "source": "deezer",
+        "duration": 166
+      },
+      {
+        "trackName": "Dogs In The Sun",
+        "previewUrl": "data/artists/audio/Adult DVD - Dogs In The Sun.mp3",
+        "source": "deezer",
+        "duration": 228
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Muireann Bradley": {
+    "bio": "Hailing from County Donegal but sounding like she’s from the deep south, 18-year-old Muireann Bradley plays and sings country blues and ragtime guitar. Her first album, I Kept These Old Blues, was mostly covers of songs by the great blues men and women of the 1920s and 30s, but you’d never know they were being sung now by a teen. An old soul, no question.",
+    "image": "data/artists/images/Muireann Bradley.jpeg",
+    "tracks": [
+      {
+        "trackName": "Candyman (Remastered)",
+        "previewUrl": "data/artists/audio/Muireann Bradley - Candyman (Remastered).mp3",
+        "source": "deezer",
+        "duration": 228
+      },
+      {
+        "trackName": "Police Dog Blues (Remastered)",
+        "previewUrl": "data/artists/audio/Muireann Bradley - Police Dog Blues (Remastered).mp3",
+        "source": "deezer",
+        "duration": 194
+      },
+      {
+        "trackName": "Richland Woman Blues (Remastered)",
+        "previewUrl": "data/artists/audio/Muireann Bradley - Richland Woman Blues (Remastered).mp3",
+        "source": "deezer",
+        "duration": 266
+      },
+      {
+        "trackName": "Shake Sugaree (Remastered)",
+        "previewUrl": "data/artists/audio/Muireann Bradley - Shake Sugaree (Remastered).mp3",
+        "source": "deezer",
+        "duration": 348
+      },
+      {
+        "trackName": "Stag O Lee (Remastered)",
+        "previewUrl": "data/artists/audio/Muireann Bradley - Stag O Lee (Remastered).mp3",
+        "source": "deezer",
+        "duration": 172
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Titanic": {
+    "bio": "Mabe Fratti’s side-project Titanic lies “somewhere between jazz and chamber pop”, a collaboration with her partner Hector Tosta that is as dramatic to listen to as its name. But unlike its nautical namesake, Titanic has a lightness of foot as the elegant musical concoctions slalom around Fratti’s honey-rich voice.",
+    "image": "data/artists/images/Titanic.jpg",
+    "tracks": [
+      {
+        "trackName": "Anónima",
+        "previewUrl": "data/artists/audio/Titanic - Anónima.mp3",
+        "source": "deezer",
+        "duration": 277
+      },
+      {
+        "trackName": "Escarbo dimensiones",
+        "previewUrl": "data/artists/audio/Titanic - Escarbo dimensiones.mp3",
+        "source": "deezer",
+        "duration": 208
+      },
+      {
+        "trackName": "Searchin'",
+        "previewUrl": "data/artists/audio/Titanic - Searchin'.mp3",
+        "source": "deezer",
+        "duration": 419
+      },
+      {
+        "trackName": "La dueña",
+        "previewUrl": "data/artists/audio/Titanic - La dueña.mp3",
+        "source": "deezer",
+        "duration": 221
+      },
+      {
+        "trackName": "Bad Times",
+        "previewUrl": "data/artists/audio/Titanic - Bad Times.mp3",
+        "source": "deezer",
+        "duration": 158
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Tom Ravenscroft (DJ)": {
+    "bio": "Long-time friend of the festival and beloved 6 Music presenter Tom Ravenscroft is back at EOTR this year for another stunning DJ set. His passion for music is as impressive as his taste, relentlessly hunting down your next favourite band on his radio show and championing countless acts that have played our stages over the years.",
+    "image": "data/artists/images/Tom Ravenscroft (DJ).jpg",
+    "tracks": [],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Tyler Ballgame": {
+    "bio": "Safe to say you haven’t heard a voice like Tyler Ballgame’s for a while – nostalgic crooning meets flashing neon bar lights as he vocally hip-thrusts his way through songs that are part rock’n’roll, part cabaret show, part old school soul. There’s a Roy Orbison vibe about the whole thing, and a slightly spooky surrealist bent.",
+    "image": "data/artists/images/Tyler Ballgame.jpg",
+    "tracks": [
+      {
+        "trackName": "Got a New Car",
+        "previewUrl": "data/artists/audio/Tyler Ballgame - Got a New Car.mp3",
+        "source": "deezer",
+        "duration": 208
+      },
+      {
+        "trackName": "Help Me Out",
+        "previewUrl": "data/artists/audio/Tyler Ballgame - Help Me Out.mp3",
+        "source": "deezer",
+        "duration": 158
+      },
+      {
+        "trackName": "Sarah",
+        "previewUrl": "data/artists/audio/Tyler Ballgame - Sarah.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "Radio",
+        "previewUrl": "data/artists/audio/Tyler Ballgame - Radio.mp3",
+        "source": "deezer",
+        "duration": 240
+      },
+      {
+        "trackName": "Hold",
+        "previewUrl": "data/artists/audio/Tyler Ballgame - Hold.mp3",
+        "source": "deezer",
+        "duration": 261
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Bridget Hayden and The Apparitions": {
+    "bio": "“The Apparitions” part of Bridget Hayden and The Apparitions is spot on for the ghostly backing sounds that accompany Bridget’s deep voice – evoking damp caves and clouds passing over the moon. “Traditional songs as heavy as the sodden moors at midnight” is how the Guardian describes them. This is folk as weighty, slow and all-encompassing as it comes.",
+    "image": "data/artists/images/Bridget Hayden and The Apparitions.webp",
+    "tracks": [
+      {
+        "trackName": "Lovely on the Water",
+        "previewUrl": "data/artists/audio/Bridget Hayden and The Apparitions - Lovely on the Water.mp3",
+        "source": "deezer",
+        "duration": 289
+      },
+      {
+        "trackName": "The Unquiet Grave",
+        "previewUrl": "data/artists/audio/Bridget Hayden and The Apparitions - The Unquiet Grave.mp3",
+        "source": "deezer",
+        "duration": 489
+      },
+      {
+        "trackName": "She Moved Through the Fayre",
+        "previewUrl": "data/artists/audio/Bridget Hayden and The Apparitions - She Moved Through the Fayre.mp3",
+        "source": "deezer",
+        "duration": 365
+      },
+      {
+        "trackName": "Red Rocking Chair",
+        "previewUrl": "data/artists/audio/Bridget Hayden and The Apparitions - Red Rocking Chair.mp3",
+        "source": "deezer",
+        "duration": 207
+      },
+      {
+        "trackName": "Factory Girl",
+        "previewUrl": "data/artists/audio/Bridget Hayden and The Apparitions - Factory Girl.mp3",
+        "source": "deezer",
+        "duration": 330
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Chastity Belt": {
+    "bio": "Much loved US four-piece Chastity Belt meld wit, melancholy and the vibe of late-night drinks with friends in a darkened park. Naming their 2024 albumLive Laugh Lovedoesn’t mean they’ve gone all gap year on us, but rather that they’re still very much willing to laugh at themselves and their maudlin Seattle rock. Gauzy guitars and clever, dreamily sung lyrics still abound.",
+    "image": "data/artists/images/Chastity Belt.jpg",
+    "tracks": [
+      {
+        "trackName": "Different Now",
+        "previewUrl": "data/artists/audio/Chastity Belt - Different Now.mp3",
+        "source": "deezer",
+        "duration": 228
+      },
+      {
+        "trackName": "Fake",
+        "previewUrl": "data/artists/audio/Chastity Belt - Fake.mp3",
+        "source": "deezer",
+        "duration": 250
+      },
+      {
+        "trackName": "Joke",
+        "previewUrl": "data/artists/audio/Chastity Belt - Joke.mp3",
+        "source": "deezer",
+        "duration": 332
+      },
+      {
+        "trackName": "I-90 Bridge",
+        "previewUrl": "data/artists/audio/Chastity Belt - I-90 Bridge.mp3",
+        "source": "deezer",
+        "duration": 294
+      },
+      {
+        "trackName": "Hollow",
+        "previewUrl": "data/artists/audio/Chastity Belt - Hollow.mp3",
+        "source": "deezer",
+        "duration": 234
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Mark William Lewis": {
+    "bio": "Not much is written about Mark William Lewis outside of his music—that’s by design and part of his pull. A London-rooted creative, he moulds dream-leaning indie, ambient tones, and lo-fi folk into pensive landscapes: murmured vocals, looping guitars, lyrics that hover between intimacy and detachment. There’s kinship with Dean Blunt but Lewis retreats further inward—like a lone voice in an empty gallery.",
+    "image": "data/artists/images/Mark William Lewis.jpeg",
+    "tracks": [
+      {
+        "trackName": "Cut Glass",
+        "previewUrl": "data/artists/audio/Mark William Lewis - Cut Glass.mp3",
+        "source": "deezer",
+        "duration": 146
+      },
+      {
+        "trackName": "Seventeen",
+        "previewUrl": "data/artists/audio/Mark William Lewis - Seventeen.mp3",
+        "source": "deezer",
+        "duration": 202
+      },
+      {
+        "trackName": "Life with Life",
+        "previewUrl": "data/artists/audio/Mark William Lewis - Life with Life.mp3",
+        "source": "deezer",
+        "duration": 128
+      },
+      {
+        "trackName": "Let's Have a Ball (feat. mark william lewis)",
+        "previewUrl": "data/artists/audio/Mark William Lewis - Let's Have a Ball (feat. mark william lewis).mp3",
+        "source": "deezer",
+        "duration": 182
+      },
+      {
+        "trackName": "Still Above",
+        "previewUrl": "data/artists/audio/Mark William Lewis - Still Above.mp3",
+        "source": "deezer",
+        "duration": 148
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Theatre": {
+    "bio": "A real if-you-know-you-know sensation, Theatre are the mysterious Irish four piece making waves with their explosive live show and complete lack of digital footprint. With no music online, you’ll have to take our word for it that they mix gorgeous, emotive melodies and stunning vocals with ethereal rock music, folk and shoegaze. Trust us, you’ll want to catch their EOTR set – then tell everyone you know about how amazing it was.",
+    "image": "data/artists/images/Theatre.jpg",
+    "tracks": [
+      {
+        "trackName": "BLUSHING",
+        "previewUrl": "data/artists/audio/Theatre - BLUSHING.mp3",
+        "source": "deezer",
+        "duration": 235
+      },
+      {
+        "trackName": "RISK OF CONTACT",
+        "previewUrl": "data/artists/audio/Theatre - RISK OF CONTACT.mp3",
+        "source": "deezer",
+        "duration": 163
+      },
+      {
+        "trackName": "OF LIGHT AND CONSCIOUSNESS",
+        "previewUrl": "data/artists/audio/Theatre - OF LIGHT AND CONSCIOUSNESS.mp3",
+        "source": "deezer",
+        "duration": 193
+      },
+      {
+        "trackName": "SECRETS WITHIN",
+        "previewUrl": "data/artists/audio/Theatre - SECRETS WITHIN.mp3",
+        "source": "deezer",
+        "duration": 207
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Bambara": {
+    "bio": "BAMBARA’s songs are chaotic, hanging together by sheer anxious energy (and pouting shouts, great swathes of drone, guitars that twang antsily). It’s visceral and vibrant yet haunting, vocalist Reid Bateh’s voice is both languid and captivating. Wildly atmospheric noise rock that has you hooked from the very first note.",
+    "image": "data/artists/images/Bambara.webp",
+    "tracks": [
+      {
+        "trackName": "Serafina",
+        "previewUrl": "data/artists/audio/Bambara - Serafina.mp3",
+        "source": "deezer",
+        "duration": 237
+      },
+      {
+        "trackName": "Pray To Me",
+        "previewUrl": "data/artists/audio/Bambara - Pray To Me.mp3",
+        "source": "deezer",
+        "duration": 209
+      },
+      {
+        "trackName": "Hiss",
+        "previewUrl": "data/artists/audio/Bambara - Hiss.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Letters From Sing Sing",
+        "previewUrl": "data/artists/audio/Bambara - Letters From Sing Sing.mp3",
+        "source": "deezer",
+        "duration": 194
+      },
+      {
+        "trackName": "Holy Bones",
+        "previewUrl": "data/artists/audio/Bambara - Holy Bones.mp3",
+        "source": "deezer",
+        "duration": 207
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Dutch Interior": {
+    "bio": "Lifelong pals Dutch Interior tend to write their songs individually and then come together to figure them out as a six-piece band. The yearning, searing emotion and compelling melodies that emerge are simultaneously solo and group efforts, with influences spanning everything from ambient to southern rock to dance: the result is a sort of country-indie-rock, “Freak Americana” with a melancholy hanging over it.",
+    "image": "data/artists/images/Dutch Interior.webp",
+    "tracks": [
+      {
+        "trackName": "It's Smokey Outside and I'm Afraid",
+        "previewUrl": "data/artists/audio/Dutch Interior - It's Smokey Outside and I'm Afraid.mp3",
+        "source": "deezer",
+        "duration": 187
+      },
+      {
+        "trackName": "Wood Knot",
+        "previewUrl": "data/artists/audio/Dutch Interior - Wood Knot.mp3",
+        "source": "deezer",
+        "duration": 261
+      },
+      {
+        "trackName": "Sandcastle Molds",
+        "previewUrl": "data/artists/audio/Dutch Interior - Sandcastle Molds.mp3",
+        "source": "deezer",
+        "duration": 198
+      },
+      {
+        "trackName": "Science Fiction",
+        "previewUrl": "data/artists/audio/Dutch Interior - Science Fiction.mp3",
+        "source": "deezer",
+        "duration": 275
+      },
+      {
+        "trackName": "Sweet Time",
+        "previewUrl": "data/artists/audio/Dutch Interior - Sweet Time.mp3",
+        "source": "deezer",
+        "duration": 222
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Black Fondu": {
+    "bio": "A mainstay of South London’s Windmill scene, Black Fondu is an enigmatic rapper who isn’t letting much slip about who he is. But that mystery just adds to the zing of his experimental rap where jackhammer beats bubble up through otherwise louche tracks and vocal loop-the-loops fly out of nowhere. His violently energetic live shows are ones to say you saw before he got big.",
+    "image": "data/artists/images/Black Fondu.jpg",
+    "tracks": [
+      {
+        "trackName": "ANOTHER DOMESTIC",
+        "previewUrl": "data/artists/audio/Black Fondu - ANOTHER DOMESTIC.mp3",
+        "source": "deezer",
+        "duration": 212
+      },
+      {
+        "trackName": "SB 1 3",
+        "previewUrl": "data/artists/audio/Black Fondu - SB 1 3.mp3",
+        "source": "deezer",
+        "duration": 157
+      },
+      {
+        "trackName": "im not sleeping",
+        "previewUrl": "data/artists/audio/Black Fondu - im not sleeping.mp3",
+        "source": "deezer",
+        "duration": 196
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Scott Lavene": {
+    "bio": "Scott Lavene deals in talking blues that meander over louche pop-rock instrumentals. The Essex storyteller came out the other side of addiction with a knack for “wry observation, humble wisdom, unguarded vulnerability and unpredictable humour” – his brand of “odd pop and twisted ballads” come with an endless capacity for redemption.",
+    "image": "data/artists/images/Scott Lavene.jpg",
+    "tracks": [
+      {
+        "trackName": "Broke",
+        "previewUrl": "data/artists/audio/Scott Lavene - Broke.mp3",
+        "source": "deezer",
+        "duration": 481
+      },
+      {
+        "trackName": "My Stereo",
+        "previewUrl": "data/artists/audio/Scott Lavene - My Stereo.mp3",
+        "source": "deezer",
+        "duration": 255
+      },
+      {
+        "trackName": "Muscle Car",
+        "previewUrl": "data/artists/audio/Scott Lavene - Muscle Car.mp3",
+        "source": "deezer",
+        "duration": 265
+      },
+      {
+        "trackName": "Breakdown",
+        "previewUrl": "data/artists/audio/Scott Lavene - Breakdown.mp3",
+        "source": "deezer",
+        "duration": 184
+      },
+      {
+        "trackName": "Apples And Pears",
+        "previewUrl": "data/artists/audio/Scott Lavene - Apples And Pears.mp3",
+        "source": "deezer",
+        "duration": 204
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Ellie O’Neill": {
+    "bio": "One of the many talents emerging from the Emerald Isle’s healthy folk scene, Ellie O’Neill finds inspiration in natural forms and ancient beauty. You can hear it in the rich sonic landscape of her first single, “Bohemia”, in which birds circle and giant rock formations pepper the horizon as her undulating acoustic guitar and voice look on.",
+    "image": "data/artists/images/Ellie O’Neill.jpg",
+    "tracks": [
+      {
+        "trackName": "Fast Love",
+        "previewUrl": "data/artists/audio/Ellie O’Neill - Fast Love.mp3",
+        "source": "deezer",
+        "duration": 215
+      },
+      {
+        "trackName": "King Luke",
+        "previewUrl": "data/artists/audio/Ellie O’Neill - King Luke.mp3",
+        "source": "deezer",
+        "duration": 222
+      },
+      {
+        "trackName": "Furnace",
+        "previewUrl": "data/artists/audio/Ellie O’Neill - Furnace.mp3",
+        "source": "deezer",
+        "duration": 297
+      },
+      {
+        "trackName": "Done by the Dogs",
+        "previewUrl": "data/artists/audio/Ellie O’Neill - Done by the Dogs.mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "People And Their Stories",
+        "previewUrl": "data/artists/audio/Ellie O’Neill - People And Their Stories.mp3",
+        "source": "deezer",
+        "duration": 155
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "shortstraw.": {
+    "bio": "Punk meets rap meets Coventry meets Erin West’s mate’s shed – that’s shortstraw., the anarchic DIY poet-slash-rapper bringing big energy and big drama to tales of life in the grey of modern Britain. Recording in the aforementioned shed, West cites Hak Baker, The Streets and Amyl & The Sniffers as influences – big bratty tunes to get you hyped for a revolution.",
+    "image": "data/artists/images/shortstraw..jpg",
+    "tracks": [
+      {
+        "trackName": "sods law",
+        "previewUrl": "data/artists/audio/shortstraw. - sods law.mp3",
+        "source": "deezer",
+        "duration": 156
+      },
+      {
+        "trackName": "bad turn",
+        "previewUrl": "data/artists/audio/shortstraw. - bad turn.mp3",
+        "source": "deezer",
+        "duration": 139
+      },
+      {
+        "trackName": "dot cotton",
+        "previewUrl": "data/artists/audio/shortstraw. - dot cotton.mp3",
+        "source": "deezer",
+        "duration": 199
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Search Results": {
+    "bio": "Dublin-based newcomers Search Results emerged onto the scene with a fresh take on the Irish post-punk sound. With the energy of a prototype Parquet Courts and a penchant for weird noises, their songs sound like guitar music from an alternative dimension and come with titles like “Big Big Chicken On A Hot Night”. Because why not?!",
+    "image": "data/artists/images/Search Results.jpg",
+    "tracks": [
+      {
+        "trackName": "Three",
+        "previewUrl": "data/artists/audio/Search Results - Three.mp3",
+        "source": "deezer",
+        "duration": 88
+      },
+      {
+        "trackName": "Nellypot",
+        "previewUrl": "data/artists/audio/Search Results - Nellypot.mp3",
+        "source": "deezer",
+        "duration": 112
+      },
+      {
+        "trackName": "On My Planet",
+        "previewUrl": "data/artists/audio/Search Results - On My Planet.mp3",
+        "source": "deezer",
+        "duration": 126
+      },
+      {
+        "trackName": "John. In A Raincoat",
+        "previewUrl": "data/artists/audio/Search Results - John. In A Raincoat.mp3",
+        "source": "deezer",
+        "duration": 144
+      },
+      {
+        "trackName": "Ounic Rick",
+        "previewUrl": "data/artists/audio/Search Results - Ounic Rick.mp3",
+        "source": "deezer",
+        "duration": 200
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Uwade": {
+    "bio": "Uwade’s voice burns like a candle in a dim room: “It’s tender and unwavering but sharp, too, like honey on the edge of a knife, or cool, clear water over stones.” Weaving through genres from RnB to Afrobeat and medieval harpsichord, she sings about death, break-ups, friendship and joy in her expressive, expansive voice.",
+    "image": "data/artists/images/Uwade.jpg",
+    "tracks": [
+      {
+        "trackName": "Nostalgia",
+        "previewUrl": "data/artists/audio/Uwade - Nostalgia.mp3",
+        "source": "deezer",
+        "duration": 229
+      },
+      {
+        "trackName": "Lodarore",
+        "previewUrl": "data/artists/audio/Uwade - Lodarore.mp3",
+        "source": "deezer",
+        "duration": 173
+      },
+      {
+        "trackName": "Do You See The Light Around Me?",
+        "previewUrl": "data/artists/audio/Uwade - Do You See The Light Around Me.mp3",
+        "source": "deezer",
+        "duration": 204
+      },
+      {
+        "trackName": "Call It A Draw",
+        "previewUrl": "data/artists/audio/Uwade - Call It A Draw.mp3",
+        "source": "deezer",
+        "duration": 203
+      },
+      {
+        "trackName": "The Place In The Sky",
+        "previewUrl": "data/artists/audio/Uwade - The Place In The Sky.mp3",
+        "source": "deezer",
+        "duration": 194
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Gal Go": {
+    "bio": "Named after a greyhound (“I’m fast and skinny”), Gal Go is multi-instrumentalist and saxophonist Ignacio Salvadores. He collaborated onThe Oozwith King Krule, who messaged him after seeing a video of him playing sax under a bridge in East London, and has since released more of his own work, mysterious dreamscapes and propulsive tracks that are impossible to pin down.",
+    "image": "data/artists/images/Gal Go.jpg",
+    "tracks": [
+      {
+        "trackName": "Otro pájaro lejano",
+        "previewUrl": "data/artists/audio/Gal Go - Otro pájaro lejano.mp3",
+        "source": "deezer",
+        "duration": 61
+      },
+      {
+        "trackName": "Zzz",
+        "previewUrl": "data/artists/audio/Gal Go - Zzz.mp3",
+        "source": "deezer",
+        "duration": 41
+      },
+      {
+        "trackName": "barefeet",
+        "previewUrl": "data/artists/audio/Gal Go - barefeet.mp3",
+        "source": "deezer",
+        "duration": 149
+      },
+      {
+        "trackName": "Burns",
+        "previewUrl": "data/artists/audio/Gal Go - Burns.mp3",
+        "source": "deezer",
+        "duration": 166
+      },
+      {
+        "trackName": "Smoke",
+        "previewUrl": "data/artists/audio/Gal Go - Smoke.mp3",
+        "source": "deezer",
+        "duration": 157
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Miriam Elhaji": {
+    "bio": "When it comes to Miriam Elhajli, the word “folk” encompasses so much – not just what we think of traditionally as “folk” sounds but also influences from her disparate heritages: the sometimes frantic Venezuelan acoustic guitar, the off-kilter sounds of Morocco and influences from North America, where she lives. She draws on jazz, too, creating expressive, eclectic songs that ebb and flow like waves.",
+    "image": "data/artists/images/Miriam Elhaji.jpg",
+    "tracks": [
+      {
+        "trackName": "Deportee",
+        "previewUrl": "data/artists/audio/Miriam Elhaji - Deportee.mp3",
+        "source": "deezer",
+        "duration": 212
+      },
+      {
+        "trackName": "Grayscale",
+        "previewUrl": "data/artists/audio/Miriam Elhaji - Grayscale.mp3",
+        "source": "deezer",
+        "duration": 175
+      },
+      {
+        "trackName": "Sail Away Ladies",
+        "previewUrl": "data/artists/audio/Miriam Elhaji - Sail Away Ladies.mp3",
+        "source": "deezer",
+        "duration": 208
+      },
+      {
+        "trackName": "r(evolving) door avenida méxico",
+        "previewUrl": "data/artists/audio/Miriam Elhaji - r(evolving) door avenida méxico.mp3",
+        "source": "deezer",
+        "duration": 165
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Westside Cowboy": {
+    "bio": "Mixing the maudlin riffs of TeenageFanclub with the grungy romanticismof Pavement, buzzy Manchesterfour-piece Westside Cowboy arewearing their hearts – and influences– firmly on their sleeves. Thissummer’s debut EP This Better BeSomething Great sees quality indieNice Swan (English Teacher) withtheir finger on pulse once again.",
+    "image": "data/artists/images/Westside Cowboy.jpeg",
+    "tracks": [
+      {
+        "trackName": "I've Never Met Anyone I Thought I Could Really Love (Until I Met You)",
+        "previewUrl": "data/artists/audio/Westside Cowboy - I've Never Met Anyone I Thought I Could Really Love (Until I Met You).mp3",
+        "source": "deezer",
+        "duration": 167
+      },
+      {
+        "trackName": "Drunk Surfer",
+        "previewUrl": "data/artists/audio/Westside Cowboy - Drunk Surfer.mp3",
+        "source": "deezer",
+        "duration": 234
+      },
+      {
+        "trackName": "Slowly I'm Sure",
+        "previewUrl": "data/artists/audio/Westside Cowboy - Slowly I'm Sure.mp3",
+        "source": "deezer",
+        "duration": 126
+      },
+      {
+        "trackName": "Shells",
+        "previewUrl": "data/artists/audio/Westside Cowboy - Shells.mp3",
+        "source": "deezer",
+        "duration": 231
+      },
+      {
+        "trackName": "Alright Alright Alright",
+        "previewUrl": "data/artists/audio/Westside Cowboy - Alright Alright Alright.mp3",
+        "source": "deezer",
+        "duration": 124
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Glasshouse Red Spider Mite": {
+    "bio": "Brighton band Glasshouse Red Spider Mite are named after the scourge of many a gardener but deal in “muddy, grizzled-up slowcore rock”. Taking the weirdest bits of psych and the globbiest bits of shoegaze, they wind them together to create something as unsettling as it is strangely beautiful.",
+    "image": "data/artists/images/Glasshouse Red Spider Mite.jpg",
+    "tracks": [
+      {
+        "trackName": "Everyone Loves You",
+        "previewUrl": "data/artists/audio/Glasshouse Red Spider Mite - Everyone Loves You.mp3",
+        "source": "deezer",
+        "duration": 394
+      },
+      {
+        "trackName": "Everyone Loves You (Radio Edit)",
+        "previewUrl": "data/artists/audio/Glasshouse Red Spider Mite - Everyone Loves You (Radio Edit).mp3",
+        "source": "deezer",
+        "duration": 217
+      },
+      {
+        "trackName": "I'm Batman",
+        "previewUrl": "data/artists/audio/Glasshouse Red Spider Mite - I'm Batman.mp3",
+        "source": "deezer",
+        "duration": 387
+      },
+      {
+        "trackName": "Time For Change",
+        "previewUrl": "data/artists/audio/Glasshouse Red Spider Mite - Time For Change.mp3",
+        "source": "deezer",
+        "duration": 413
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Yoshika Colwell": {
+    "bio": "You can hear from her gentle fluttering compositions and warm, graceful vocals that Yoshika Colwill lives in a caravan in the countryside. The peaceful existence seeps into her folk-adjacent music, rich in self-reflection and gossamer-fine. A captivating artist, she writes songs “in order to understand the strange experience of being a human.”",
+    "image": "data/artists/images/Yoshika Colwell.jpg",
+    "tracks": [
+      {
+        "trackName": "In Bloom",
+        "previewUrl": "data/artists/audio/Yoshika Colwell - In Bloom.mp3",
+        "source": "deezer",
+        "duration": 236
+      },
+      {
+        "trackName": "No Ideology",
+        "previewUrl": "data/artists/audio/Yoshika Colwell - No Ideology.mp3",
+        "source": "deezer",
+        "duration": 229
+      },
+      {
+        "trackName": "On & On",
+        "previewUrl": "data/artists/audio/Yoshika Colwell - On & On.mp3",
+        "source": "deezer",
+        "duration": 232
+      },
+      {
+        "trackName": "Turn My Face Away",
+        "previewUrl": "data/artists/audio/Yoshika Colwell - Turn My Face Away.mp3",
+        "source": "deezer",
+        "duration": 252
+      },
+      {
+        "trackName": "There's Got To Be A Loser Babe",
+        "previewUrl": "data/artists/audio/Yoshika Colwell - There's Got To Be A Loser Babe.mp3",
+        "source": "deezer",
+        "duration": 262
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Dove Ellis": {
+    "bio": "Dove Ellis is a songwriter and performer from the west of Ireland. His writing covers a range of styles, from soft acoustic ballads to hammering bass lines to visceral, ambient soundscapes. With no music to be found – besides his homemade CD’s of hissy 4-track demos – Dove is preparing to release his hotly anticipated debut single.",
+    "image": "data/artists/images/Dove Ellis.webp",
+    "tracks": [
+      {
+        "trackName": "What a Dream",
+        "previewUrl": "data/artists/audio/Dove Ellis - What a Dream.mp3",
+        "source": "deezer",
+        "duration": 170
+      },
+      {
+        "trackName": "Better Than Me",
+        "previewUrl": "data/artists/audio/Dove Ellis - Better Than Me.mp3",
+        "source": "deezer",
+        "duration": 160
+      },
+      {
+        "trackName": "Jersey Giant",
+        "previewUrl": "data/artists/audio/Dove Ellis - Jersey Giant.mp3",
+        "source": "deezer",
+        "duration": 244
+      },
+      {
+        "trackName": "Left to Hold",
+        "previewUrl": "data/artists/audio/Dove Ellis - Left to Hold.mp3",
+        "source": "deezer",
+        "duration": 188
+      },
+      {
+        "trackName": "Us and Our Rustic Souls",
+        "previewUrl": "data/artists/audio/Dove Ellis - Us and Our Rustic Souls.mp3",
+        "source": "deezer",
+        "duration": 208
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "RIP Magic": {
+    "bio": "You want to listen to RIP Magic? Tough luck babes, there’s no music and barely any info online about the band that everyone is clamouring to see this year. What we do know is that they’re a duo, one of them’s in Sorry, Tyler The Creator is a fan, there should be at least a single soon, and their sound “splits the difference between 90s experimental electronic music, 2010s indie-rock, weird European cold wave and Nine Inch Nails”. See you down the front.",
+    "image": "data/artists/images/RIP Magic.jpg",
+    "tracks": [
+      {
+        "trackName": "Loot",
+        "previewUrl": "data/artists/audio/RIP Magic - Loot.mp3",
+        "source": "deezer",
+        "duration": 165
+      },
+      {
+        "trackName": "Dox",
+        "previewUrl": "data/artists/audio/RIP Magic - Dox.mp3",
+        "source": "deezer",
+        "duration": 161
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  },
+  "Dactyl Terra": {
+    "bio": "From the valleys of South Wales, Dactyl Terra come with sounds from beyond the everyday milieu. Like psychedelic extraterrestrials, the four-piece’s music is “infectious space rock” with “cosmic melodies” and “laser beam boogaloo for the celestial earthlings”. That is to say, it has the bounce of moon boots, the weirdness of another dimension, and the laid-back vibe of a herbal high.",
+    "image": "data/artists/images/Dactyl Terra.jpeg",
+    "tracks": [
+      {
+        "trackName": "Mountain Shaking",
+        "previewUrl": "data/artists/audio/Dactyl Terra - Mountain Shaking.mp3",
+        "source": "deezer",
+        "duration": 278
+      },
+      {
+        "trackName": "Swordfish",
+        "previewUrl": "data/artists/audio/Dactyl Terra - Swordfish.mp3",
+        "source": "deezer",
+        "duration": 305
+      },
+      {
+        "trackName": "Universe Of Cat",
+        "previewUrl": "data/artists/audio/Dactyl Terra - Universe Of Cat.mp3",
+        "source": "deezer",
+        "duration": 244
+      },
+      {
+        "trackName": "Let's Go Climbing",
+        "previewUrl": "data/artists/audio/Dactyl Terra - Let's Go Climbing.mp3",
+        "source": "deezer",
+        "duration": 141
+      },
+      {
+        "trackName": "Floating Island",
+        "previewUrl": "data/artists/audio/Dactyl Terra - Floating Island.mp3",
+        "source": "deezer",
+        "duration": 310
+      }
+    ],
+    "lastfm_popular": [],
+    "audio_sources_tried": [
+      "deezer",
+      "itunes",
+      "lastfm"
+    ]
+  }
+}

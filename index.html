@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3498db" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Festival Companion 2025</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="offline-indicator" id="offlineIndicator">
+    <i class="fas fa-wifi-slash"></i> Offline Mode
+  </div>
+
+  <div id="loader">
+      <div class="spinner"></div>
+      <span id="offline-status">Preparing offline mode…</span>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <div class="header-top">
+        <div class="logo">
+          <div class="logo-icon"><i class="fas fa-music"></i></div>
+          <div class="logo-text">
+            <h1>Festival Companion</h1>
+            <p>End of the Road 2025</p>
+          </div>
+        </div>
+        <div class="controls">
+          <button class="btn btn-primary" id="viewScheduleBtn"><i class="fas fa-calendar"></i> My Schedule</button>
+          <button class="btn btn-secondary" id="exportBtn"><i class="fas fa-download"></i> Export</button>
+<!-- This is your updated button HTML -->
+            <button class="btn btn-secondary" id="prefetchBtn" disabled>
+                <i class="fas fa-sync fa-spin"></i> Loading...
+            </button>          <button class="btn btn-secondary" id="printBtn"><i class="fas fa-print"></i> Print</button>
+          <button class="btn btn-secondary" id="installBtn" style="display:none;"><i class="fas fa-download"></i> Install App</button>
+        </div>
+      </div>
+
+      <div class="search-container">
+        <input id="searchInput" class="search-input" placeholder="Search for artists..." />
+        <i class="fas fa-search search-icon"></i>
+      </div>
+
+      <div id="dayTabs" class="day-tabs"></div>
+
+      <div id="weatherWidget" class="weather-widget">
+        <div class="weather-header">
+          <div class="weather-title">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <span id="weatherLocation">Loading weather...</span>
+            <span id="weatherDateRange" style="color:#6b7b88;font-weight:600;"></span>
+            <span id="weatherSourceTag" style="color:#6b7b88;font-weight:600;"></span>
+          </div>
+          <div class="weather-actions">
+            <button class="btn btn-secondary" id="editWeatherBtn" title="Change location/dates"><i class="fa-solid fa-pen"></i></button>
+            <button class="btn btn-secondary" id="refreshWeatherBtn" title="Refresh"><i class="fa-solid fa-rotate"></i></button>
+          </div>
+        </div>
+        <div id="weatherDays" class="weather-days"></div>
+        <div id="weatherEdit" class="weather-edit" style="display:none;">
+          <input type="text" id="weatherLocationInput" placeholder="Location (e.g., Tollard Royal, Dorset, UK)" />
+          <input type="date" id="weatherStartDateInput" />
+          <button class="btn btn-primary" id="saveWeatherBtn"><i class="fa-solid fa-check"></i> Save</button>
+        </div>
+        <div id="weatherNote" class="weather-footer-note"></div>
+      </div>
+    </div>
+
+    <div id="scheduleSummary" class="schedule-summary" style="display:none;">
+      <div class="summary-header">
+        <h2 class="summary-title">My Schedule</h2>
+        <span id="scheduleCount" class="summary-count">0 acts selected</span>
+      </div>
+      <div id="scheduleList" class="schedule-list"></div>
+    </div>
+
+    <div id="festivalGrid" class="festival-grid"></div>
+  </div>
+
+  <!-- Artist Modal -->
+  <div id="artistModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button id="modalCloseBtn" class="modal-close"><i class="fas fa-times"></i></button>
+        <h2 id="modalTitle" style="margin:0;">Artist Information</h2>
+      </div>
+      <div class="modal-body">
+        <div class="artist-info-grid">
+          <img id="artistImage" class="artist-image" src="" alt="Artist" />
+          <div class="artist-details">
+            <h2 id="artistName">Artist Name</h2>
+            <div id="artistGenres" class="artist-genres"></div>
+            <p id="artistBio" class="artist-bio">Loading artist information...</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+              <a id="spotifyLink" href="#" target="_blank" class="btn btn-primary" style="text-decoration:none;" rel="noopener"><i class="fab fa-spotify"></i> Spotify</a>
+              <a id="youtubeLink" href="#" target="_blank" class="btn btn-secondary" style="text-decoration:none;" rel="noopener"><i class="fab fa-youtube"></i> YouTube</a>
+              <a id="wikiLink" href="#" target="_blank" class="btn btn-secondary" style="text-decoration:none;display:none;" rel="noopener"><i class="fab fa-wikipedia-w"></i> Wikipedia</a>
+            </div>
+          </div>
+        </div>
+        <div class="tracks">
+          <h3 style="margin-bottom:10px;">Top tracks</h3>
+          <div id="trackList" class="track-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky mini-player -->
+  <div id="miniPlayer" class="mini-player hidden" aria-live="polite">
+    <img id="miniArt" src="" alt="Artwork" />
+    <div class="mini-info">
+      <div id="miniTitle" class="mini-title">Not Playing</div>
+      <div id="miniSub" class="mini-sub"></div>
+    </div>
+    <div class="mini-controls">
+      <button id="miniPlayPause" class="action-btn" title="Play/Pause"><i class="fa-solid fa-play"></i></button>
+    </div>
+    <input id="miniSeek" type="range" min="0" max="100" value="0" aria-label="Seek" />
+    <div id="miniTime" class="mini-time">0:00</div>
+    <audio id="globalAudio" crossorigin="anonymous"></audio>
+  </div>
+
+  
+  
+  
+  <script src="js/app.js" defer></script>
+</body>
+</html>
